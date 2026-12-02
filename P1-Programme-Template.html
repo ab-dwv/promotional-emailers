@@ -16,23 +16,22 @@
       .outer-pad { padding:0!important; }
       .header-pad { padding:12px 18px!important; }
       .logo { width:136px!important; }
-      .hero-copy,.hero-image { display:block!important; width:100%!important; }
-      .hero-pad { padding:23px 19px 25px!important; }
-      .hero-title { font-size:34px!important; line-height:38px!important; letter-spacing:-.9px!important; }
-      .hero-art { height:220px!important;object-position:center 49%!important;clip-path:none!important; }
+      .hero-band { padding:8px 8px 0!important; }
+      .hero-stage { height:420px!important; }
+      .hero-heading { height:105px!important;padding:20px 16px 0!important; }
+      .hero-title { font-size:43px!important;line-height:49px!important;letter-spacing:-1px!important; }
+      .hero-greeting { padding:0 20px 22px!important; }
+      .hero-cta { padding:19px 19px 22px!important; }
       .section-pad { padding-left:19px!important; padding-right:19px!important; }
       .section-title { font-size:25px!important;line-height:31px!important; }
-      .highlights-grid,.highlights-grid > tbody,.highlights-grid > tbody > tr { display:block!important;width:100%!important; }
-      .highlight { display:block!important;width:auto!important; }
-      .highlight-gap { display:block!important;width:100%!important;height:9px!important; }
-      .card-icon { width:49px!important; }
-      .fact { padding:12px 9px!important; }
-      .fact-value { font-size:23px!important;line-height:29px!important; }
-      .fact-label { font-size:12px!important; }
+      .programme-highlights,.programme-highlights > tbody,.programme-highlights > tbody > tr { display:block!important;width:100%!important; }
+      .programme-highlight-copy,.programme-highlight-art { display:block!important;width:100%!important; }
+      .programme-highlight-copy { padding:0 0 10px!important; }
+      .programme-highlight-copy h3,.programme-highlight-copy p { padding-right:0!important; }
       .closing-pad { padding:27px 19px 30px!important; }
     }
     @media screen and (max-width:350px) {
-      .hero-title {font-size:30px!important;line-height:34px!important;}
+      .hero-title { font-size:38px!important;line-height:44px!important; }
     }
   </style>
 </head>
@@ -42,7 +41,7 @@
        Preview: See what you’ll study, what you’ll build and how to apply.
        Map {FirstName} to your platform’s first-name field with “there” as the fallback.
        Map {UnsubscribeURL} to your platform's unsubscribe field.
-       Hero photo source: https://www.sharda.ac.in/connect/news-details/sharda-university-internal-smart-india-hackathon-2026/ -->
+       Hero photo reference: https://www.sharda.ac.in/attachments/school_brochure/SSOL_Brochure_2026.pdf#page=2 -->
   <div style="display:none;overflow:hidden;max-height:0;max-width:0;opacity:0;mso-hide:all;font-size:1px;line-height:1px;">See what you’ll study, what you’ll build and how to apply.</div>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#eaf0f7">
     <tr><td class="outer-pad" align="center" style="padding:24px 0;">
@@ -54,94 +53,83 @@
             <td valign="middle" align="right" style="color:#ffffff;font:600 12px/17px 'Poppins','Segoe UI',Arial,sans-serif;">Undergraduate<br>admissions</td>
           </tr></table>
         </td></tr>
-        <tr><td bgcolor="#0b2a5b">
-          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;"><tr>
-            <td class="hero-copy" width="56%" valign="middle" bgcolor="#0b2a5b" style="background-color:#0b2a5b;background-image:linear-gradient(116deg,#0b2a5b 22%,#1558a9);">
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-                <td class="hero-pad" style="padding:24px 14px 26px 30px;">
-                  <p style="margin:0 0 9px;color:#9fe7f2;font:700 11px/16px 'Poppins','Segoe UI',Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase;">Programme highlights</p>
-                  <h1 class="hero-title" style="margin:0;color:#ffffff;font:800 40px/44px 'Poppins','Segoe UI',Arial,sans-serif;letter-spacing:-1.3px;">Build what’s next with <span style="color:#ffc72c;">Computer Science  gi.</span></h1>
-                  <p style="margin:12px 0 7px;color:#ffffff;font:600 14px/21px 'Poppins','Segoe UI',Arial,sans-serif;">B.Tech Computer Science &amp; Engineering</p>
-                  <p style="margin:0 0 14px;color:#e6efff;font:15px/22px 'Segoe UI',Arial,sans-serif;">Start with code, then put it to work in the lab and on projects.</p>
-                  <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
-                      <td align="center" bgcolor="#ffc72c" style="background:#ffc72c;border-radius:24px;mso-padding-alt:13px 21px;">
-                        <a class="brochure-link" href="https://www.sharda.ac.in/attachments/school_brochure/SSCSE_Brochure_2026_Web1.pdf" style="display:inline-block;padding:13px 21px;border-radius:24px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;text-decoration:none;">Download brochure&nbsp; <span aria-hidden="true">&#8595;</span></a>
-                      </td>
-                    </tr></table>
+        <tr><td class="hero-band" bgcolor="#ffc72c" style="padding:12px 12px 0;background-color:#ffc72c;background-image:linear-gradient(115deg,#ffe58b,#ffc72c);">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+            <!-- Replace the local hero image path with its public HTTPS URL before sending. -->
+            <tr><td align="center" bgcolor="#0b2a5b" style="background-color:#0b2a5b;background-image:linear-gradient(to bottom,rgba(11,42,91,.98) 0%,rgba(11,42,91,.84) 17%,rgba(11,42,91,.16) 39%,rgba(11,42,91,.12) 57%,rgba(11,42,91,.94) 83%,#0b2a5b 100%),url('p2-assets/sharda-campus-banner.jpg');background-size:cover;background-position:center 51%;border-radius:10px;">
+              <table role="presentation" class="hero-stage" width="100%" cellpadding="0" cellspacing="0" border="0" style="height:514px;">
+                <tr><td class="hero-heading" align="center" valign="top" height="132" style="padding:25px 24px 0;">
+                  <h1 class="hero-title" style="margin:0;color:#ffffff;font:800 57px/62px 'Poppins','Segoe UI',Arial,sans-serif;letter-spacing:-1.8px;">B.Tech <span style="color:#ffc72c;">CSE</span></h1>
+                  <p style="margin:5px 0 0;color:#e4ebff;font:600 16px/23px 'Poppins','Segoe UI',Arial,sans-serif;">Computer Science &amp; Engineering</p>
+                </td></tr>
+                <tr><td class="hero-greeting" align="center" valign="bottom" style="padding:0 32px 29px;">
+                  <h2 style="margin:0 0 5px;color:#ffc72c;font:700 29px/35px 'Poppins','Segoe UI',Arial,sans-serif;">Hi Aman,</h2>
+                  <p style="margin:0 auto;max-width:500px;color:#ffffff;font:16px/23px 'Segoe UI',Arial,sans-serif;">Explore what you can study and build in B.Tech CSE at Sharda University.</p>
+                </td></tr>
+              </table>
+            </td></tr>
+            <tr><td class="hero-cta" align="center" style="padding:23px 24px 27px;">
+              <p style="margin:0 0 17px;color:#263652;font:16px/24px 'Segoe UI',Arial,sans-serif;">Compare specialisations and see what you’ll study in the programme brochure.</p>
+              <table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0"><tr>
+                <td align="center" bgcolor="#0e3f83" style="background:#0e3f83;border-radius:26px;mso-padding-alt:14px 31px;">
+                  <a class="brochure-link" href="https://www.sharda.ac.in/attachments/school_brochure/SSCSE_Brochure_2026_Web1.pdf" style="display:inline-block;padding:14px 31px;border-radius:26px;color:#ffffff;font:700 16px/21px 'Poppins','Segoe UI',Arial,sans-serif;text-decoration:none;">Download brochure&nbsp; <span aria-hidden="true" style="color:#ffc72c;">&#8595;</span></a>
                 </td>
               </tr></table>
-            </td>
-            <td class="hero-image" width="44%" valign="middle" bgcolor="#0b2a5b" style="font-size:0;line-height:0;">
-              <img class="hero-art" src="https://www.sharda.ac.in/attachments/happening_images/internal-smart-india-hackathon-2026.webp" width="308" alt="Students collaborating around a laptop at Sharda University’s internal Smart India Hackathon"
-                   style="display:block;width:100%;height:346px;object-fit:cover;object-position:53% center;border:0;clip-path:polygon(11% 0,100% 0,100% 100%,0 100%);">
-            </td>
-          </tr></table>
+            </td></tr>
+          </table>
         </td></tr>
 
-        <tr><td class="section-pad" bgcolor="#ffffff" style="padding:23px 30px 20px;">
-          <h2 class="section-title" style="margin:0 0 4px;color:#16215b;font:700 29px/35px 'Poppins','Segoe UI',Arial,sans-serif;">Hi {FirstName},</h2>
-          <p style="margin:0;color:#37445b;font:16px/23px 'Segoe UI',Arial,sans-serif;">What could you build in four years? At Sharda, the B.Tech CSE curriculum takes you from your first programming class to a final-year capstone.</p>
-        </td></tr>
-        <tr><td class="section-pad" bgcolor="#ffffff" style="padding:0 30px 17px;">
-          <h2 class="section-title" align="center" style="margin:0 0 10px;color:#16215b;font:700 26px/32px 'Poppins','Segoe UI',Arial,sans-serif;">What you’ll learn and build</h2>
-          <table role="presentation" class="highlights-grid" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;">
+        <tr><td class="section-pad" bgcolor="#ffffff" style="padding:22px 30px 23px;">
+          <h2 class="section-title" align="center" style="margin:0 0 19px;color:#16215b;font:700 28px/34px 'Poppins','Segoe UI',Arial,sans-serif;">Programme Highlights</h2>
+          <!-- Replace these local placeholder image paths with public HTTPS image URLs and update their alt text before sending. -->
+          <table role="presentation" class="programme-highlights" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;">
             <tr>
-              <td class="highlight" valign="middle" bgcolor="#edf5ff" style="border:1px solid #c9defb;border-radius:9px;border-top:3px solid #174e94;">
-                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-                  <td class="card-icon" align="center" width="58" aria-hidden="true" style="width:58px;color:#0e3f83;font:bold 23px/28px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;"><div style="width:34px;height:34px;margin:0 auto;background:#174e94;border-radius:8px;color:#ffffff;text-align:center;font:bold 17px/34px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;">&#9671;</div></td>
-                  <td class="card-copy" style="padding:12px 13px 13px 11px;border-left:1px solid #c9defb;">
-                    <h3 style="margin:0 0 3px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;">Specialisations</h3>
-                    <p style="margin:0;color:#37445b;font:14px/20px 'Segoe UI',Arial,sans-serif;">Choose a direction in AI and machine learning, data science, cybersecurity or full-stack development.</p>
-                  </td>
-                </tr></table>
+              <td class="programme-highlight-copy" width="52%" valign="middle">
+                <h3 style="margin:0 0 8px;padding-right:24px;color:#16215b;font:700 20px/26px 'Poppins','Segoe UI',Arial,sans-serif;">Specialisations</h3>
+                <p style="margin:0;padding-right:24px;color:#37445b;font:16px/23px 'Segoe UI',Arial,sans-serif;">Choose a direction in AI and machine learning, data science, cybersecurity or full-stack development.</p>
               </td>
-              <td class="highlight-gap" width="9" style="width:9px;font-size:0;line-height:0;">&nbsp;</td>
-              <td class="highlight" valign="middle" bgcolor="#e9f8f5" style="border:1px solid #c3eade;border-radius:9px;border-top:3px solid #087166;">
-                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-                  <td class="card-icon" align="center" width="58" aria-hidden="true" style="width:58px;color:#0e3f83;font:bold 23px/28px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;"><div style="width:34px;height:34px;margin:0 auto;background:#087166;border-radius:8px;color:#ffffff;text-align:center;font:bold 17px/34px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;">&#9776;</div></td>
-                  <td class="card-copy" style="padding:12px 13px 13px 11px;border-left:1px solid #c3eade;">
-                    <h3 style="margin:0 0 3px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;">Curriculum</h3>
-                    <p style="margin:0;color:#37445b;font:14px/20px 'Segoe UI',Arial,sans-serif;">Study how software is built, from data structures and operating systems to hands-on machine learning labs.</p>
-                  </td>
-                </tr></table>
+              <td class="programme-highlight-art" width="48%" valign="middle">
+                <img src="assets/p1-placeholder-specialisations.png" width="307" alt="Specialisations image placeholder" style="display:block;width:100%;height:auto;border:0;border-radius:14px;">
               </td>
             </tr>
-            <tr><td class="highlight-gap" colspan="3" height="9" style="height:9px;font-size:0;line-height:9px;">&nbsp;</td></tr>
+            <tr><td colspan="2" height="16" style="height:16px;font-size:0;line-height:16px;">&nbsp;</td></tr>
             <tr>
-              <td class="highlight" valign="middle" bgcolor="#fff6df" style="border:1px solid #f3dc9b;border-radius:9px;border-top:3px solid #845a06;">
-                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-                  <td class="card-icon" align="center" width="58" aria-hidden="true" style="width:58px;color:#0e3f83;font:bold 23px/28px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;"><div style="width:34px;height:34px;margin:0 auto;background:#845a06;border-radius:8px;color:#ffffff;text-align:center;font:bold 17px/34px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;">&lt;/&gt;</div></td>
-                  <td class="card-copy" style="padding:12px 13px 13px 11px;border-left:1px solid #f3dc9b;">
-                    <h3 style="margin:0 0 3px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;">Industry projects</h3>
-                    <p style="margin:0;color:#37445b;font:14px/20px 'Segoe UI',Arial,sans-serif;">Test your skills in project-based labs and summer internships, then build a final-year capstone.</p>
-                  </td>
-                </tr></table>
+              <td class="programme-highlight-copy" width="52%" valign="middle">
+                <h3 style="margin:0 0 8px;padding-right:24px;color:#16215b;font:700 20px/26px 'Poppins','Segoe UI',Arial,sans-serif;">Curriculum</h3>
+                <p style="margin:0;padding-right:24px;color:#37445b;font:16px/23px 'Segoe UI',Arial,sans-serif;">Study how software is built, from data structures and operating systems to hands-on machine learning labs.</p>
               </td>
-              <td class="highlight-gap" width="9" style="width:9px;font-size:0;line-height:0;">&nbsp;</td>
-              <td class="highlight" valign="middle" bgcolor="#f0f2ff" style="border:1px solid #dbe1fc;border-radius:9px;border-top:3px solid #44579b;">
-                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-                  <td class="card-icon" align="center" width="58" aria-hidden="true" style="width:58px;color:#0e3f83;font:bold 23px/28px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;"><div style="width:34px;height:34px;margin:0 auto;background:#44579b;border-radius:8px;color:#ffffff;text-align:center;font:bold 17px/34px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;">&#9734;</div></td>
-                  <td class="card-copy" style="padding:12px 13px 13px 11px;border-left:1px solid #dbe1fc;">
-                    <h3 style="margin:0 0 3px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;">Certifications</h3>
-                    <p style="margin:0;color:#37445b;font:14px/20px 'Segoe UI',Arial,sans-serif;">Explore certifications through the Full Stack Development track with Xebia Academic Alliance.</p>
-                  </td>
-                </tr></table>
+              <td class="programme-highlight-art" width="48%" valign="middle">
+                <img src="assets/p1-placeholder-curriculum.png" width="307" alt="Curriculum image placeholder" style="display:block;width:100%;height:auto;border:0;border-radius:14px;">
+              </td>
+            </tr>
+            <tr><td colspan="2" height="16" style="height:16px;font-size:0;line-height:16px;">&nbsp;</td></tr>
+            <tr>
+              <td class="programme-highlight-copy" width="52%" valign="middle">
+                <h3 style="margin:0 0 8px;padding-right:24px;color:#16215b;font:700 20px/26px 'Poppins','Segoe UI',Arial,sans-serif;">Industry projects</h3>
+                <p style="margin:0;padding-right:24px;color:#37445b;font:16px/23px 'Segoe UI',Arial,sans-serif;">Test your skills in project-based labs and summer internships, then build a final-year capstone.</p>
+              </td>
+              <td class="programme-highlight-art" width="48%" valign="middle">
+                <img src="assets/p1-placeholder-industry-projects.png" width="307" alt="Industry projects image placeholder" style="display:block;width:100%;height:auto;border:0;border-radius:14px;">
+              </td>
+            </tr>
+            <tr><td colspan="2" height="16" style="height:16px;font-size:0;line-height:16px;">&nbsp;</td></tr>
+            <tr>
+              <td class="programme-highlight-copy" width="52%" valign="middle">
+                <h3 style="margin:0 0 8px;padding-right:24px;color:#16215b;font:700 20px/26px 'Poppins','Segoe UI',Arial,sans-serif;">Certifications</h3>
+                <p style="margin:0;padding-right:24px;color:#37445b;font:16px/23px 'Segoe UI',Arial,sans-serif;">Explore certifications through the Full Stack Development track with Xebia Academic Alliance.</p>
+              </td>
+              <td class="programme-highlight-art" width="48%" valign="middle">
+                <img src="assets/p1-placeholder-certifications.png" width="307" alt="Certifications image placeholder" style="display:block;width:100%;height:auto;border:0;border-radius:14px;">
               </td>
             </tr>
           </table>
         </td></tr>
 
-        <tr><td class="section-pad" bgcolor="#ffffff" style="padding:0 30px 20px;">
-          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#e5effd" style="table-layout:fixed;border-top:3px solid #2977da;border-radius:0 0 9px 9px;"><tr>
-            <td class="fact" width="39%" valign="top" style="padding:13px 18px;">
-              <p class="fact-label" style="margin:0;color:#33496b;font:600 13px/18px 'Poppins','Segoe UI',Arial,sans-serif;">Programme duration</p>
-              <p class="fact-value" style="margin:2px 0 0;color:#16215b;font:800 29px/34px 'Poppins','Segoe UI',Arial,sans-serif;">4 years</p>
-              <p style="margin:2px 0 0;color:#37445b;font:13px/18px 'Segoe UI',Arial,sans-serif;">8 semesters</p>
-            </td>
-            <td class="fact" width="61%" valign="top" style="padding:13px 18px;border-left:1px solid #bfd2ee;">
-              <p class="fact-label" style="margin:0;color:#33496b;font:600 13px/18px 'Poppins','Segoe UI',Arial,sans-serif;">Eligibility for Indian applicants</p>
-              <p class="fact-value" style="margin:2px 0 0;color:#16215b;font:800 29px/34px 'Poppins','Segoe UI',Arial,sans-serif;">60% minimum</p>
-              <p style="margin:2px 0 0;color:#37445b;font:13px/18px 'Segoe UI',Arial,sans-serif;">In Class X and in the Class XII aggregate. <a href="https://www.sharda.ac.in/programmes/btech-computer-science/" style="color:#0e3f83;text-decoration:underline;">See full criteria</a>.</p>
+        <tr><td class="section-pad" bgcolor="#ffffff" style="padding:0 30px 16px;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+            <td bgcolor="#0b2a5b" style="padding:13px 16px;border-left:4px solid #ffc72c;border-radius:7px;">
+              <h2 style="margin:0 0 4px;color:#ffc72c;font:700 16px/22px 'Poppins','Segoe UI',Arial,sans-serif;">Where could CSE take you?</h2>
+              <p style="margin:0;color:#ffffff;font:15px/21px 'Segoe UI',Arial,sans-serif;">Get mentoring, career guidance and placement support as you explore tech roles, startups or higher studies.</p>
             </td>
           </tr></table>
         </td></tr>
