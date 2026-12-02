@@ -14,25 +14,23 @@
     img { -ms-interpolation-mode:bicubic; }
     @media screen and (max-width:600px) {
       .outer-pad { padding:0!important; }
-      .header-pad,.footer-pad { padding:15px 18px!important; }
-      .logo { width:128px!important; }
-      .hero-pad { padding:25px 19px 20px!important; }
-      .welcome-title { font-size:35px!important; line-height:40px!important; letter-spacing:-1.25px!important; }
-      .intro { font-size:16px!important; line-height:24px!important; }
-      .campus-image { height:149px!important; }
-      .stat { padding:13px 6px 14px!important; }
-      .stat-value { font-size:27px!important; line-height:31px!important; }
-      .stat-label { font-size:11px!important; line-height:15px!important; }
-      .section-pad { padding:25px 19px!important; }
-      .section-title { font-size:25px!important; line-height:31px!important; }
-      .feature-pad { padding:8px 7px 10px!important; }
-      .feature-title { font-size:11px!important; line-height:15px!important; }
-      .feature-copy { font-size:12px!important; line-height:16px!important; }
-      .cta-outer { padding:0 19px 23px!important; }
-      .cta-pad { padding:21px 14px 23px!important; }
+      .header-pad { padding:12px 18px!important; }
+      .logo { width:136px!important; }
+      .hero-pad { padding:23px 19px 25px!important; }
+      .hero-title { font-size:34px!important; line-height:38px!important; letter-spacing:-.9px!important; }
+      .hero-art { height:174px!important;object-position:center 52%!important; }
+      .section-pad { padding-left:19px!important; padding-right:19px!important; }
+      .section-title { font-size:25px!important;line-height:31px!important; }
+      .highlights-grid,.highlights-grid > tbody,.highlights-grid > tbody > tr { display:block!important;width:100%!important; }
+      .highlight { display:block!important;width:auto!important; }
+      .highlight-gap { display:block!important;width:100%!important;height:9px!important; }
+      .card-icon { width:49px!important; }
+      .fact { padding:12px 9px!important; }
+      .fact-value { font-size:23px!important;line-height:29px!important; }
+      .fact-label { font-size:11px!important;line-height:15px!important; }
     }
     @media screen and (max-width:350px) {
-      .welcome-title { font-size:30px!important; line-height:35px!important; }
+      .hero-title {font-size:30px!important;line-height:34px!important;}
     }
   </style>
 </head>
@@ -40,7 +38,7 @@
   <!-- P2 / Day 0 / Email only / First message after enquiry capture for all programmes.
        Subject: Welcome to Sharda University
        Preview: Meet our Greater Noida campus, see how Sharda uses AI and explore your programme.
-       Brand and campus image reference: https://admissions.sharda.ac.in/apply2 -->
+       Campus photograph source: https://www.sharda.ac.in/campuslife/infrastructure/ -->
   <div style="display:none;overflow:hidden;max-height:0;max-width:0;opacity:0;mso-hide:all;font-size:1px;line-height:1px;">
     Meet our Greater Noida campus, see how Sharda uses AI and explore your programme.
   </div>
@@ -49,113 +47,132 @@
     <tr><td class="outer-pad" align="center" style="padding:24px 0;">
       <!--[if mso]><table role="presentation" width="700" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->
       <table id="emailer" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:100%;max-width:700px;">
-        <tr><td class="header-pad" bgcolor="#0e3f83" style="padding:13px 32px;border-bottom:4px solid #ffc72c;">
+        <tr><td class="header-pad" bgcolor="#0e3f83" style="padding:13px 30px;border-bottom:4px solid #ffc72c;">
           <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-            <td><img class="logo" src="https://admissions.sharda.ac.in/img/logo.png" width="154" alt="Sharda University"
-                     style="display:block;width:154px;max-width:100%;height:auto;border:0;"></td>
-            <td align="right" valign="middle" style="color:#ffffff;font:600 13px/18px 'Poppins','Segoe UI',Arial,sans-serif;">Admissions</td>
+            <td><img class="logo" src="https://admissions.sharda.ac.in/img/logo.png" width="154" alt="Sharda University" style="display:block;width:154px;height:auto;border:0;"></td>
+            <td valign="middle" align="right" style="color:#ffffff;font:600 12px/17px 'Poppins','Segoe UI',Arial,sans-serif;">Admissions</td>
           </tr></table>
         </td></tr>
-
-        <tr><td class="hero-pad" bgcolor="#f4f7fc"
-                style="padding:28px 32px 23px;background-color:#f4f7fc;background-image:radial-gradient(circle at 1px 1px,#e0e8f4 1px,transparent 1.4px);background-size:15px 15px;">
-          <p style="margin:0 0 8px;color:#0e3f83;font:700 11px/16px 'Poppins','Segoe UI',Arial,sans-serif;letter-spacing:1.35px;text-transform:uppercase;">Greater Noida, India</p>
-          <h1 class="welcome-title" style="margin:0;color:#16215b;font:800 47px/53px 'Poppins','Segoe UI',Arial,sans-serif;letter-spacing:-1.9px;">Welcome to<br><span style="background-image:linear-gradient(transparent 72%,#ffc72c 72%,#ffc72c 92%,transparent 92%);">Sharda University</span></h1>
-          <p class="intro" style="margin:12px 0 18px;color:#37445b;font:16px/24px 'Segoe UI',Arial,sans-serif;">Thanks for your interest in Sharda. Get to know our Greater Noida campus, see how our schools are using AI, and explore what you could study here.</p>
-          <img class="campus-image" src="https://admissions.sharda.ac.in/img/cta-panorama-1920.jpg" width="636"
-               alt="Panoramic view of Sharda University’s red-brick campus buildings in Greater Noida"
-               style="display:block;width:100%;height:176px;object-fit:cover;object-position:center;border:0;border-radius:9px;">
+        <!-- Campus hero. The welcome text remains visible if images are blocked. -->
+        <tr><td bgcolor="#0b2a5b" style="font-size:0;line-height:0;">
+          <img class="hero-art" src="https://www.sharda.ac.in/attachments/infrastructure_images/infra.jpg" width="700"
+               alt="Sharda University’s red-brick campus buildings in Greater Noida"
+               style="display:block;width:100%;height:243px;object-fit:cover;object-position:center 53%;border:0;filter:saturate(1.15) contrast(1.04);">
+        </td></tr>
+        <tr><td class="hero-pad" bgcolor="#0b2a5b"
+                style="padding:25px 30px 28px;background-color:#0b2a5b;background-image:linear-gradient(116deg,#0b2a5b 22%,#1558a9);border-top:4px solid #ffc72c;">
+          <p style="margin:0 0 7px;color:#9fe7f2;font:700 11px/17px 'Poppins','Segoe UI',Arial,sans-serif;letter-spacing:1.7px;text-transform:uppercase;">Greater Noida, India</p>
+          <h1 class="hero-title" style="margin:0;color:#ffffff;font:800 43px/48px 'Poppins','Segoe UI',Arial,sans-serif;letter-spacing:-1.35px;">Welcome to <span style="color:#ffc72c;">Sharda University</span></h1>
+          <p style="margin:10px 0 0;color:#eef5ff;font:16px/23px 'Segoe UI',Arial,sans-serif;">Thanks for getting in touch with Sharda University. Choosing what to study is a big decision. A good place to start is to see what you’ll learn, how you’ll put it into practice and who you’ll learn alongside.</p>
         </td></tr>
 
-        <tr><td bgcolor="#ffffff" style="border-bottom:1px solid #e1e8f2;">
+        <tr><td class="section-pad" bgcolor="#ffffff" style="padding:23px 30px 0;">
           <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;"><tr>
-            <td class="stat" width="33%" align="center" valign="top" style="padding:16px 10px 18px;">
-              <p class="stat-value" style="margin:0;color:#16215b;font:800 34px/39px 'Poppins','Segoe UI',Arial,sans-serif;">63</p>
-              <p class="stat-label" style="margin:3px 0 0;color:#46546b;font:13px/18px 'Segoe UI',Arial,sans-serif;">acres on campus</p>
+            <td width="33%" class="fact" align="center" valign="top" bgcolor="#fff0c0" style="padding:13px 9px 14px;border-top:3px solid #ffc72c;border-radius:0 0 7px 7px;">
+              <p class="fact-value" style="margin:0;color:#5b4000;font:800 33px/38px 'Poppins','Segoe UI',Arial,sans-serif;">63</p>
+              <p class="fact-label" style="margin:1px 0 0;color:#33496b;font:600 12px/17px 'Poppins','Segoe UI',Arial,sans-serif;">acres on campus</p>
             </td>
-            <td class="stat" width="34%" align="center" valign="top" style="padding:16px 10px 18px;border-left:1px solid #e1e8f2;">
-              <p class="stat-value" style="margin:0;color:#16215b;font:800 34px/39px 'Poppins','Segoe UI',Arial,sans-serif;">95+</p>
-              <p class="stat-label" style="margin:3px 0 0;color:#46546b;font:13px/18px 'Segoe UI',Arial,sans-serif;">countries represented<br>by students</p>
+            <td width="8" style="width:8px;font-size:0;line-height:0;">&nbsp;</td>
+            <td width="33%" class="fact" align="center" valign="top" bgcolor="#daf5f8" style="padding:13px 9px 14px;border-top:3px solid #1ca8bd;border-radius:0 0 7px 7px;">
+              <p class="fact-value" style="margin:0;color:#075863;font:800 33px/38px 'Poppins','Segoe UI',Arial,sans-serif;">95+</p>
+              <p class="fact-label" style="margin:1px 0 0;color:#33496b;font:600 12px/17px 'Poppins','Segoe UI',Arial,sans-serif;">countries represented by students</p>
             </td>
-            <td class="stat" width="33%" align="center" valign="top" style="padding:16px 10px 18px;border-left:1px solid #e1e8f2;">
-              <p class="stat-value" style="margin:0;color:#16215b;font:800 34px/39px 'Poppins','Segoe UI',Arial,sans-serif;">87th</p>
-              <p class="stat-label" style="margin:3px 0 0;color:#46546b;font:13px/18px 'Segoe UI',Arial,sans-serif;">NIRF University<br>ranking, 2025</p>
+            <td width="8" style="width:8px;font-size:0;line-height:0;">&nbsp;</td>
+            <td width="33%" class="fact" align="center" valign="top" bgcolor="#e9f1ff" style="padding:13px 9px 14px;border-top:3px solid #2977da;border-radius:0 0 7px 7px;">
+              <p class="fact-value" style="margin:0;color:#16457f;font:800 33px/38px 'Poppins','Segoe UI',Arial,sans-serif;">87th</p>
+              <p class="fact-label" style="margin:1px 0 0;color:#33496b;font:600 12px/17px 'Poppins','Segoe UI',Arial,sans-serif;">NIRF University ranking, 2025</p>
             </td>
           </tr></table>
         </td></tr>
 
-        <tr><td class="section-pad" bgcolor="#ffffff" style="padding:26px 32px 24px;">
-          <h2 class="section-title" style="margin:0 0 12px;color:#16215b;font:700 29px/36px 'Poppins','Segoe UI',Arial,sans-serif;letter-spacing:-.65px;">How Sharda is using AI</h2>
-          <table role="presentation" class="feature-grid" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;">
+        <tr><td class="section-pad" bgcolor="#ffffff" style="padding:24px 30px 22px;">
+          <h2 class="section-title" style="margin:0 0 11px;color:#16215b;font:700 29px/35px 'Poppins','Segoe UI',Arial,sans-serif;letter-spacing:-.65px;">How Sharda is using AI</h2>
+          <table role="presentation" class="highlights-grid" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;">
             <tr>
-              <td class="feature" valign="top" bgcolor="#eef5ff" style="border-top:3px solid #0e3f83;border-radius:0 0 8px 8px;">
-                <div class="feature-pad" style="padding:10px 11px 12px;">
-                  <h3 class="feature-title" style="margin:0 0 4px;color:#16215b;font:700 15px/19px 'Poppins','Segoe UI',Arial,sans-serif;">Business</h3>
-                  <p class="feature-copy" style="margin:0;color:#37445b;font:13px/18px 'Segoe UI',Arial,sans-serif;">MBA students study generative AI and predictive analytics.</p>
-                </div>
+              <td class="highlight" valign="middle" bgcolor="#edf5ff" style="border:1px solid #cadffb;border-radius:9px;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+                  <td class="card-icon" align="center" width="58" aria-hidden="true" style="width:58px;color:#0e3f83;font:bold 23px/28px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;"><div style="width:32px;height:32px;margin:0 auto;background:#174e94;border-radius:8px;color:#ffffff;text-align:center;font:bold 17px/32px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;">&#8599;</div></td>
+                  <td class="card-copy" style="padding:12px 13px 13px 11px;border-left:1px solid #cadffb;">
+                    <h3 style="margin:0 0 3px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;">Business</h3>
+                    <p style="margin:0;color:#37445b;font:14px/20px 'Segoe UI',Arial,sans-serif;">MBA students study generative AI and predictive analytics.</p>
+                  </td>
+                </tr></table>
               </td>
-              <td width="8" style="width:8px;font-size:0;line-height:0;">&nbsp;</td>
-              <td class="feature" valign="top" bgcolor="#eaf7f6" style="border-top:3px solid #087166;border-radius:0 0 8px 8px;">
-                <div class="feature-pad" style="padding:10px 11px 12px;">
-                  <h3 class="feature-title" style="margin:0 0 4px;color:#16215b;font:700 15px/19px 'Poppins','Segoe UI',Arial,sans-serif;">Law</h3>
-                  <p class="feature-copy" style="margin:0;color:#37445b;font:13px/18px 'Segoe UI',Arial,sans-serif;">The 8rney partnership supports AI-assisted legal research.</p>
-                </div>
-              </td>
-              <td width="8" style="width:8px;font-size:0;line-height:0;">&nbsp;</td>
-              <td class="feature" valign="top" bgcolor="#fff8e3" style="border-top:3px solid #956100;border-radius:0 0 8px 8px;">
-                <div class="feature-pad" style="padding:10px 11px 12px;">
-                  <h3 class="feature-title" style="margin:0 0 4px;color:#16215b;font:700 15px/19px 'Poppins','Segoe UI',Arial,sans-serif;">Humanities</h3>
-                  <p class="feature-copy" style="margin:0;color:#37445b;font:13px/18px 'Segoe UI',Arial,sans-serif;">Sharda created its campus tour film entirely with AI.</p>
-                </div>
+              <td class="highlight-gap" width="9" style="width:9px;font-size:0;line-height:0;">&nbsp;</td>
+              <td class="highlight" valign="middle" bgcolor="#e9f8f5" style="border:1px solid #c3eade;border-radius:9px;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+                  <td class="card-icon" align="center" width="58" aria-hidden="true" style="width:58px;color:#0e3f83;font:bold 23px/28px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;"><div style="width:32px;height:32px;margin:0 auto;background:#087166;border-radius:8px;color:#ffffff;text-align:center;font:bold 17px/32px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;">&#9878;&#65038;</div></td>
+                  <td class="card-copy" style="padding:12px 13px 13px 11px;border-left:1px solid #c3eade;">
+                    <h3 style="margin:0 0 3px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;">Law</h3>
+                    <p style="margin:0;color:#37445b;font:14px/20px 'Segoe UI',Arial,sans-serif;">The 8rney partnership supports AI-assisted legal research.</p>
+                  </td>
+                </tr></table>
               </td>
             </tr>
-            <tr><td colspan="5" height="8" style="height:8px;font-size:0;line-height:8px;">&nbsp;</td></tr>
+            <tr><td class="highlight-gap" colspan="3" height="9" style="height:9px;font-size:0;line-height:9px;">&nbsp;</td></tr>
             <tr>
-              <td class="feature" valign="top" bgcolor="#eaf7f6" style="border-top:3px solid #087166;border-radius:0 0 8px 8px;">
-                <div class="feature-pad" style="padding:10px 11px 12px;">
-                  <h3 class="feature-title" style="margin:0 0 4px;color:#16215b;font:700 15px/19px 'Poppins','Segoe UI',Arial,sans-serif;">Engineering</h3>
-                  <p class="feature-copy" style="margin:0;color:#37445b;font:13px/18px 'Segoe UI',Arial,sans-serif;">B.Tech CSE offers an AI and machine learning specialisation.</p>
-                </div>
+              <td class="highlight" valign="middle" bgcolor="#fff6df" style="border:1px solid #f3dc9b;border-radius:9px;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+                  <td class="card-icon" align="center" width="58" aria-hidden="true" style="width:58px;color:#0e3f83;font:bold 23px/28px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;"><div style="width:32px;height:32px;margin:0 auto;background:#845a06;border-radius:8px;color:#ffffff;text-align:center;font:bold 17px/32px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;">&#9654;</div></td>
+                  <td class="card-copy" style="padding:12px 13px 13px 11px;border-left:1px solid #f3dc9b;">
+                    <h3 style="margin:0 0 3px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;">Humanities</h3>
+                    <p style="margin:0;color:#37445b;font:14px/20px 'Segoe UI',Arial,sans-serif;">Sharda created its campus tour film entirely with AI.</p>
+                  </td>
+                </tr></table>
               </td>
-              <td width="8" style="width:8px;font-size:0;line-height:0;">&nbsp;</td>
-              <td class="feature" valign="top" bgcolor="#fff8e3" style="border-top:3px solid #956100;border-radius:0 0 8px 8px;">
-                <div class="feature-pad" style="padding:10px 11px 12px;">
-                  <h3 class="feature-title" style="margin:0 0 4px;color:#16215b;font:700 15px/19px 'Poppins','Segoe UI',Arial,sans-serif;">Sciences</h3>
-                  <p class="feature-copy" style="margin:0;color:#37445b;font:13px/18px 'Segoe UI',Arial,sans-serif;">Physics students can minor in AI-based computational physics.</p>
-                </div>
+              <td class="highlight-gap" width="9" style="width:9px;font-size:0;line-height:0;">&nbsp;</td>
+              <td class="highlight" valign="middle" bgcolor="#e9f8f5" style="border:1px solid #c3eade;border-radius:9px;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+                  <td class="card-icon" align="center" width="58" aria-hidden="true" style="width:58px;color:#0e3f83;font:bold 23px/28px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;"><div style="width:32px;height:32px;margin:0 auto;background:#087166;border-radius:8px;color:#ffffff;text-align:center;font:bold 17px/32px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;">&lt;/&gt;</div></td>
+                  <td class="card-copy" style="padding:12px 13px 13px 11px;border-left:1px solid #c3eade;">
+                    <h3 style="margin:0 0 3px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;">Engineering</h3>
+                    <p style="margin:0;color:#37445b;font:14px/20px 'Segoe UI',Arial,sans-serif;">B.Tech CSE offers an AI and machine learning specialisation.</p>
+                  </td>
+                </tr></table>
               </td>
-              <td width="8" style="width:8px;font-size:0;line-height:0;">&nbsp;</td>
-              <td class="feature" valign="top" bgcolor="#eef5ff" style="border-top:3px solid #0e3f83;border-radius:0 0 8px 8px;">
-                <div class="feature-pad" style="padding:10px 11px 12px;">
-                  <h3 class="feature-title" style="margin:0 0 4px;color:#16215b;font:700 15px/19px 'Poppins','Segoe UI',Arial,sans-serif;">Medicine</h3>
-                  <p class="feature-copy" style="margin:0;color:#37445b;font:13px/18px 'Segoe UI',Arial,sans-serif;">A workshop explored AI for literature reviews and data analysis.</p>
-                </div>
+            </tr>
+            <tr><td class="highlight-gap" colspan="3" height="9" style="height:9px;font-size:0;line-height:9px;">&nbsp;</td></tr>
+            <tr>
+              <td class="highlight" valign="middle" bgcolor="#fff6df" style="border:1px solid #f3dc9b;border-radius:9px;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+                  <td class="card-icon" align="center" width="58" aria-hidden="true" style="width:58px;color:#0e3f83;font:bold 23px/28px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;"><div style="width:32px;height:32px;margin:0 auto;background:#845a06;border-radius:8px;color:#ffffff;text-align:center;font:bold 17px/32px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;">&#9883;</div></td>
+                  <td class="card-copy" style="padding:12px 13px 13px 11px;border-left:1px solid #f3dc9b;">
+                    <h3 style="margin:0 0 3px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;">Sciences</h3>
+                    <p style="margin:0;color:#37445b;font:14px/20px 'Segoe UI',Arial,sans-serif;">Physics students can minor in AI-based computational physics.</p>
+                  </td>
+                </tr></table>
+              </td>
+              <td class="highlight-gap" width="9" style="width:9px;font-size:0;line-height:0;">&nbsp;</td>
+              <td class="highlight" valign="middle" bgcolor="#edf5ff" style="border:1px solid #cadffb;border-radius:9px;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+                  <td class="card-icon" align="center" width="58" aria-hidden="true" style="width:58px;color:#0e3f83;font:bold 23px/28px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;"><div style="width:32px;height:32px;margin:0 auto;background:#174e94;border-radius:8px;color:#ffffff;text-align:center;font:bold 17px/32px 'Segoe UI Symbol','Segoe UI',Arial,sans-serif;">+</div></td>
+                  <td class="card-copy" style="padding:12px 13px 13px 11px;border-left:1px solid #cadffb;">
+                    <h3 style="margin:0 0 3px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;">Medicine</h3>
+                    <p style="margin:0;color:#37445b;font:14px/20px 'Segoe UI',Arial,sans-serif;">A workshop explored AI for literature reviews and data analysis.</p>
+                  </td>
+                </tr></table>
               </td>
             </tr>
           </table>
         </td></tr>
 
-        <tr><td class="cta-outer" bgcolor="#ffffff" style="padding:0 32px 25px;">
+        <tr><td class="section-pad" align="center" bgcolor="#ffffff" style="padding:0 30px 23px;">
           <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-            <td class="cta-pad" align="center" bgcolor="#0e3f83" style="padding:22px 22px 24px;background:#0e3f83;border-radius:10px;text-align:center;">
-              <h2 class="section-title" style="margin:0;color:#ffffff;font:700 27px/34px 'Poppins','Segoe UI',Arial,sans-serif;letter-spacing:-.5px;">Explore programmes at Sharda</h2>
-              <p style="margin:5px 0 15px;color:#ecf4ff;font:15px/22px 'Segoe UI',Arial,sans-serif;">Browse courses across our schools and find the right fit for your interests.</p>
+            <td align="center" bgcolor="#ffc72c" style="padding:20px 13px 22px;border-radius:9px;background-color:#ffc72c;background-image:linear-gradient(115deg,#ffe58b,#ffc72c);">
+              <h2 class="section-title" style="margin:0;color:#16215b;font:700 25px/31px 'Poppins','Segoe UI',Arial,sans-serif;">Find the programme for you</h2>
+              <p style="margin:5px 0 13px;color:#324460;font:15px/22px 'Segoe UI',Arial,sans-serif;">See what you could study across Sharda’s schools.</p>
               <table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0"><tr>
-                <td align="center" bgcolor="#ffc72c" style="background:#ffc72c;border-radius:25px;mso-padding-alt:13px 22px;">
-                  <a href="https://www.sharda.ac.in/academics/" style="display:inline-block;padding:13px 22px;border-radius:25px;color:#16215b;font:600 15px/21px 'Poppins','Segoe UI',Arial,sans-serif;text-decoration:none;">Explore your programme&nbsp; &#8599;</a>
+                <td align="center" bgcolor="#0b2a5b" style="background:#0b2a5b;border-radius:24px;mso-padding-alt:13px 21px;">
+                  <a class="programme-link" href="https://www.sharda.ac.in/academics/" style="display:inline-block;padding:13px 21px;border-radius:24px;color:#ffffff;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;text-decoration:none;">Explore your programme&nbsp; <span aria-hidden="true" style="color:#ffc72c;">&#8599;</span></a>
                 </td>
               </tr></table>
             </td>
           </tr></table>
         </td></tr>
-        <tr><td class="footer-pad" bgcolor="#0b2a5b" style="padding:17px 32px;">
-          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-            <td valign="top" style="color:#e4ebff;font:12px/18px 'Segoe UI',Arial,sans-serif;">
-              <strong style="color:#ffffff;">Sharda University Admissions</strong><br>
-              Plot No. 32–34, Knowledge Park III<br>Greater Noida, Uttar Pradesh 201310
-            </td>
-            <td align="right" valign="top"><a href="{UnsubscribeURL}" style="color:#ffffff;text-decoration:underline;font:12px/18px 'Segoe UI',Arial,sans-serif;">Unsubscribe</a></td>
-          </tr></table>
+        <tr><td class="section-pad" align="center" bgcolor="#0b2a5b" style="padding:16px 30px 18px;color:#e4ebff;font:12px/18px 'Segoe UI',Arial,sans-serif;">
+          <strong style="color:#ffffff;font-size:14px;">Sharda University Admissions</strong><br>
+          Plot No. 32–34, Knowledge Park III, Greater Noida, Uttar Pradesh 201310<br>
+          <a href="{UnsubscribeURL}" style="color:#ffffff;text-decoration:underline;">Unsubscribe</a>
         </td></tr>
       </table>
       <!--[if mso]></td></tr></table><![endif]-->
