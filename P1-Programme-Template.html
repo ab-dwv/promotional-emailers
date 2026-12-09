@@ -12,25 +12,34 @@
     body, table, td, p, a { -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; }
     table, td { mso-table-lspace:0; mso-table-rspace:0; }
     img { -ms-interpolation-mode:bicubic; }
+    @supports (background-clip:text) {
+      .scholarship-number {
+        background-image:repeating-linear-gradient(180deg,#ffc75a 0,#ffc75a 4px,#d59131 4px,#d59131 5px);
+        background-clip:text;
+        -webkit-text-fill-color:transparent;
+      }
+    }
     @media screen and (max-width:600px) {
       .outer-pad { padding:0!important; }
       .header-pad { padding:12px 18px!important; }
       .logo { width:136px!important; }
       .hero-stage { height:420px!important; }
       .hero-heading { height:105px!important;padding:20px 16px 0!important; }
-      .hero-title { font-size:43px!important;line-height:49px!important;letter-spacing:-1px!important; }
-      .hero-greeting { padding:0 20px 22px!important; }
-      .hero-cta { padding:19px 19px 22px!important; }
+      .hero-title { font-size:32px!important;line-height:37px!important;letter-spacing:-.9px!important; }
+      .hero-title-break { display:none!important; }
+      .hero-cta { padding:0 19px 22px!important; }
       .section-pad { padding-left:19px!important; padding-right:19px!important; }
+      .scholarship-pad { padding-left:10px!important;padding-right:10px!important; }
       .section-title { font-size:25px!important;line-height:31px!important; }
       .programme-highlights,.programme-highlights > tbody,.programme-highlights > tbody > tr { display:block!important;width:100%!important; }
-      .programme-highlight-copy,.programme-highlight-art { display:block!important;width:100%!important; }
-      .programme-highlight-copy { padding:0 0 10px!important; }
-      .programme-highlight-copy h3,.programme-highlight-copy p { padding-right:0!important; }
+      .programme-card { display:block!important;width:auto!important;padding:0!important; }
+      .programme-gap { display:block!important;width:100%!important;height:12px!important;background-color:transparent!important; }
+      .programme-row-gap { height:12px!important; }
+      .programme-row-gap td { display:none!important; }
       .closing-pad { padding:27px 19px 30px!important; }
     }
     @media screen and (max-width:350px) {
-      .hero-title { font-size:38px!important;line-height:44px!important; }
+      .hero-title { font-size:27px!important;line-height:32px!important; }
     }
   </style>
 </head>
@@ -40,7 +49,7 @@
        Preview: See what you’ll study, what you’ll build and how to apply.
        Map {FirstName} to your platform’s first-name field with “there” as the fallback.
        Map {UnsubscribeURL} to your platform's unsubscribe field.
-       Hero photo reference: https://www.sharda.ac.in/attachments/school_brochure/SSOL_Brochure_2026.pdf#page=2 -->
+       Hero photo source: https://www.sharda.ac.in/connect/news-details/sharda-university-internal-smart-india-hackathon-2026/ -->
   <div style="display:none;overflow:hidden;max-height:0;max-width:0;opacity:0;mso-hide:all;font-size:1px;line-height:1px;">See what you’ll study, what you’ll build and how to apply.</div>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#eaf0f7">
     <tr><td class="outer-pad" align="center" style="padding:24px 0;">
@@ -52,79 +61,133 @@
             <td valign="middle" align="right" style="color:#ffffff;font:600 12px/17px 'Poppins','Segoe UI',Arial,sans-serif;">Undergraduate<br>admissions</td>
           </tr></table>
         </td></tr>
-        <!-- Replace the local hero image path with its public HTTPS URL before sending. -->
-        <tr><td align="center" bgcolor="#0b2a5b" style="background-color:#0b2a5b;background-image:linear-gradient(to bottom,rgba(11,42,91,.98) 0%,rgba(11,42,91,.84) 17%,rgba(11,42,91,.16) 39%,rgba(11,42,91,.12) 57%,rgba(11,42,91,.94) 83%,#0b2a5b 100%),url('p2-assets/sharda-campus-banner.jpg');background-size:cover;background-position:center 51%;">
+        <!-- Students collaborating at Sharda University's internal Smart India Hackathon. -->
+        <tr><td class="hero-photo" align="center" bgcolor="#0b2a5b" style="background-color:#0b2a5b;background-image:linear-gradient(to bottom,rgba(11,42,91,.96) 0%,rgba(11,42,91,.77) 19%,rgba(11,42,91,.05) 37%,rgba(11,42,91,.08) 61%,rgba(11,42,91,.91) 87%,#0b2a5b 100%),url('https://www.sharda.ac.in/attachments/happening_images/internal-smart-india-hackathon-2026.webp');background-size:cover;background-position:55% center;">
           <table role="presentation" class="hero-stage" width="100%" cellpadding="0" cellspacing="0" border="0" style="height:514px;">
             <tr><td class="hero-heading" align="center" valign="top" height="132" style="padding:25px 24px 0;">
-              <h1 class="hero-title" style="margin:0;color:#ffffff;font:800 57px/62px 'Poppins','Segoe UI',Arial,sans-serif;letter-spacing:-1.8px;">B.Tech <span style="color:#ffc72c;">CSE</span></h1>
-              <p style="margin:5px 0 0;color:#e4ebff;font:600 16px/23px 'Poppins','Segoe UI',Arial,sans-serif;">Computer Science &amp; Engineering</p>
+              <h1 class="hero-title" style="margin:0;color:#ffffff;font:800 42px/47px 'Poppins','Segoe UI',Arial,sans-serif;letter-spacing:-1.35px;">Here’s what your B.Tech <br class="hero-title-break">at <span style="color:#ffc72c;">Sharda</span> looks like</h1>
             </td></tr>
-            <tr><td class="hero-greeting" align="center" valign="bottom" style="padding:0 32px 29px;">
-              <h2 style="margin:0 0 5px;color:#ffc72c;font:700 29px/35px 'Poppins','Segoe UI',Arial,sans-serif;">Hi Aman,</h2>
-              <p style="margin:0 auto;max-width:500px;color:#ffffff;font:16px/23px 'Segoe UI',Arial,sans-serif;">Explore what you can study and build in B.Tech CSE at Sharda University.</p>
+            <tr><td class="hero-cta" align="center" valign="bottom" style="padding:0 24px 29px;">
+              <table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0"><tr>
+                <td align="center" bgcolor="#ffc72c" style="background:#ffc72c;border-radius:26px;mso-padding-alt:14px 31px;">
+                  <a class="brochure-link" href="https://www.sharda.ac.in/attachments/school_brochure/SSCSE_Brochure_2026_Web1.pdf" style="display:inline-block;padding:14px 31px;border-radius:26px;color:#0b2a5b;font:700 16px/21px 'Poppins','Segoe UI',Arial,sans-serif;text-decoration:none;">Download brochure&nbsp; <span aria-hidden="true">&#8595;</span></a>
+                </td>
+              </tr></table>
             </td></tr>
           </table>
         </td></tr>
-        <tr><td class="hero-cta" align="center" bgcolor="#ffc72c" style="padding:23px 32px 26px;background-color:#ffc72c;background-image:linear-gradient(115deg,#ffe58b,#ffc72c);">
-          <p style="margin:0 0 17px;color:#263652;font:16px/24px 'Segoe UI',Arial,sans-serif;">Compare specialisations and see what you’ll study in the programme brochure.</p>
-          <table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0"><tr>
-            <td align="center" bgcolor="#0e3f83" style="background:#0e3f83;border-radius:26px;mso-padding-alt:14px 31px;">
-              <a class="brochure-link" href="https://www.sharda.ac.in/attachments/school_brochure/SSCSE_Brochure_2026_Web1.pdf" style="display:inline-block;padding:14px 31px;border-radius:26px;color:#ffffff;font:700 16px/21px 'Poppins','Segoe UI',Arial,sans-serif;text-decoration:none;">Download brochure&nbsp; <span aria-hidden="true" style="color:#ffc72c;">&#8595;</span></a>
-            </td>
-          </tr></table>
+
+        <tr><td class="section-pad" align="left" bgcolor="#ffffff" style="padding:23px 30px 21px;text-align:left;">
+          <p style="margin:0 0 6px;color:#0b2a5b;font:700 22px/29px 'Poppins','Segoe UI',Arial,sans-serif;">Hi Aman,</p>
+          <p style="margin:0;color:#37445b;font:16px/24px 'Segoe UI',Arial,sans-serif;">If you’re exploring B.Tech Computer Science &amp; Engineering, here’s a closer look at what you can study and build at Sharda University.</p>
         </td></tr>
 
-        <tr><td class="section-pad" bgcolor="#ffffff" style="padding:22px 30px 23px;">
+        <tr><td class="section-pad" bgcolor="#ffffff" style="padding:0 30px 23px;">
           <h2 class="section-title" align="center" style="margin:0 0 19px;color:#16215b;font:700 28px/34px 'Poppins','Segoe UI',Arial,sans-serif;">Programme Highlights</h2>
-          <!-- Replace these local placeholder image paths with public HTTPS image URLs and update their alt text before sending. -->
+          <!-- Highlight references
+               AWS: https://www.sharda.ac.in/attachments/downloadcenter_files/SET_Newsletter_August_to_October_2020.pdf#page=19
+               Labs and winners: https://www.sharda.ac.in/department/computer-science-and-engineering-cse/
+               Incubator, overseas selections and chapters: https://www.sharda.ac.in/attachments/downloadcenter_files/SSCSE_Brochure_2025.pdf#page=3
+               Exchange: https://www.sharda.ac.in/international/semester-exchange/ -->
           <table role="presentation" class="programme-highlights" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;">
-            <tr>
-              <td class="programme-highlight-copy" width="52%" valign="middle">
-                <h3 style="margin:0 0 8px;padding-right:24px;color:#16215b;font:700 20px/26px 'Poppins','Segoe UI',Arial,sans-serif;">Specialisations</h3>
-                <p style="margin:0;padding-right:24px;color:#37445b;font:16px/23px 'Segoe UI',Arial,sans-serif;">Choose a direction in AI and machine learning, data science, cybersecurity or full-stack development.</p>
+            <tr class="programme-row">
+              <td class="programme-card" valign="middle" style="padding:0 14px 0 0;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;"><tr>
+                  <td class="programme-highlight-art" width="106" valign="middle" style="width:106px;">
+                    <img src="https://sharda.ac.in/assets/imgs/library1.jpeg" width="106" height="108" alt="Students working on laptops at Sharda University" style="display:block;width:100%;height:108px;object-fit:cover;object-position:73% center;border:0;border-radius:8px;color:#16215b;font:12px/15px Arial,sans-serif;">
+                  </td>
+                  <td class="programme-highlight-copy" valign="middle" style="padding:5px 0 5px 11px;">
+                    <h3 style="margin:0 0 4px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;">AWS cloud computing</h3>
+                    <p style="margin:0;color:#37445b;font:13px/18px 'Segoe UI',Arial,sans-serif;">In 2020, Sharda was among seven Indian institutions adopting AWS Educate cloud coursework.</p>
+                  </td>
+                </tr></table>
               </td>
-              <td class="programme-highlight-art" width="48%" valign="middle">
-                <img src="assets/p1-placeholder-specialisations.png" width="307" alt="Specialisations image placeholder" style="display:block;width:100%;height:auto;border:0;border-radius:14px;">
-              </td>
-            </tr>
-            <tr><td colspan="2" height="16" style="height:16px;font-size:0;line-height:16px;">&nbsp;</td></tr>
-            <tr>
-              <td class="programme-highlight-copy" width="52%" valign="middle">
-                <h3 style="margin:0 0 8px;padding-right:24px;color:#16215b;font:700 20px/26px 'Poppins','Segoe UI',Arial,sans-serif;">Curriculum</h3>
-                <p style="margin:0;padding-right:24px;color:#37445b;font:16px/23px 'Segoe UI',Arial,sans-serif;">Study how software is built, from data structures and operating systems to hands-on machine learning labs.</p>
-              </td>
-              <td class="programme-highlight-art" width="48%" valign="middle">
-                <img src="assets/p1-placeholder-curriculum.png" width="307" alt="Curriculum image placeholder" style="display:block;width:100%;height:auto;border:0;border-radius:14px;">
-              </td>
-            </tr>
-            <tr><td colspan="2" height="16" style="height:16px;font-size:0;line-height:16px;">&nbsp;</td></tr>
-            <tr>
-              <td class="programme-highlight-copy" width="52%" valign="middle">
-                <h3 style="margin:0 0 8px;padding-right:24px;color:#16215b;font:700 20px/26px 'Poppins','Segoe UI',Arial,sans-serif;">Industry projects</h3>
-                <p style="margin:0;padding-right:24px;color:#37445b;font:16px/23px 'Segoe UI',Arial,sans-serif;">Test your skills in project-based labs and summer internships, then build a final-year capstone.</p>
-              </td>
-              <td class="programme-highlight-art" width="48%" valign="middle">
-                <img src="assets/p1-placeholder-industry-projects.png" width="307" alt="Industry projects image placeholder" style="display:block;width:100%;height:auto;border:0;border-radius:14px;">
+              <td class="programme-gap programme-divider" width="1" bgcolor="#cbdcf0" style="width:1px;font-size:0;line-height:0;">&nbsp;</td>
+              <td class="programme-card" valign="middle" style="padding:0 0 0 14px;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;"><tr>
+                  <td class="programme-highlight-art" width="106" valign="middle" style="width:106px;">
+                    <img src="https://www.sharda.ac.in/attachments/happening_images/internal-smart-india-hackathon-2026.webp" width="106" height="108" alt="Sharda students collaborating on a computing project at the internal hackathon" style="display:block;width:100%;height:108px;object-fit:cover;object-position:43% center;border:0;border-radius:8px;color:#16215b;font:12px/15px Arial,sans-serif;">
+                  </td>
+                  <td class="programme-highlight-copy" valign="middle" style="padding:5px 0 5px 11px;">
+                    <h3 style="margin:0 0 4px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;">Industry-sponsored labs</h3>
+                    <p style="margin:0;color:#37445b;font:13px/18px 'Segoe UI',Arial,sans-serif;">Explore connected devices in Sharda’s IoT lab, co-sponsored by Aeris Communications.</p>
+                  </td>
+                </tr></table>
               </td>
             </tr>
-            <tr><td colspan="2" height="16" style="height:16px;font-size:0;line-height:16px;">&nbsp;</td></tr>
-            <tr>
-              <td class="programme-highlight-copy" width="52%" valign="middle">
-                <h3 style="margin:0 0 8px;padding-right:24px;color:#16215b;font:700 20px/26px 'Poppins','Segoe UI',Arial,sans-serif;">Certifications</h3>
-                <p style="margin:0;padding-right:24px;color:#37445b;font:16px/23px 'Segoe UI',Arial,sans-serif;">Explore certifications through the Full Stack Development track with Xebia Academic Alliance.</p>
+            <tr class="programme-row-gap">
+              <td height="14" style="height:14px;font-size:0;line-height:0;">&nbsp;</td>
+              <td class="programme-divider" width="1" bgcolor="#cbdcf0" style="width:1px;font-size:0;line-height:0;">&nbsp;</td>
+              <td style="font-size:0;line-height:0;">&nbsp;</td>
+            </tr>
+            <tr class="programme-row">
+              <td class="programme-card" valign="middle" style="padding:0 14px 0 0;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;"><tr>
+                  <td class="programme-highlight-art" width="106" valign="middle" style="width:106px;">
+                    <div style="height:108px;overflow:hidden;border-radius:8px;">
+                      <img src="https://www.sharda.ac.in/attachments/happening_images/sharda-udyami-expo-2026-iia-collaboration-n.webp" width="106" height="108" alt="Representatives at the Sharda Udyami Expo with the Indian Industries Association" style="display:block;width:100%;height:136px;object-fit:cover;object-position:center top;border:0;color:#16215b;font:12px/15px Arial,sans-serif;">
+                    </div>
+                  </td>
+                  <td class="programme-highlight-copy" valign="middle" style="padding:5px 0 5px 11px;">
+                    <h3 style="margin:0 0 4px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;">MSME projects</h3>
+                    <p style="margin:0;color:#37445b;font:13px/18px 'Segoe UI',Arial,sans-serif;">Develop practical ideas through live projects supported by Sharda’s MSME-accredited incubator.</p>
+                  </td>
+                </tr></table>
               </td>
-              <td class="programme-highlight-art" width="48%" valign="middle">
-                <img src="assets/p1-placeholder-certifications.png" width="307" alt="Certifications image placeholder" style="display:block;width:100%;height:auto;border:0;border-radius:14px;">
+              <td class="programme-gap programme-divider" width="1" bgcolor="#cbdcf0" style="width:1px;font-size:0;line-height:0;">&nbsp;</td>
+              <td class="programme-card" valign="middle" style="padding:0 0 0 14px;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;"><tr>
+                  <td class="programme-highlight-art" width="106" valign="middle" style="width:106px;">
+                    <img src="https://www.sharda.ac.in/attachments/common_files/myongji-university-1-2.jpg" width="106" height="108" alt="Myongji University, a Sharda B.Tech CSE exchange partner in South Korea" style="display:block;width:100%;height:108px;object-fit:cover;object-position:43% center;border:0;border-radius:8px;color:#16215b;font:12px/15px Arial,sans-serif;">
+                  </td>
+                  <td class="programme-highlight-copy" valign="middle" style="padding:5px 0 5px 11px;">
+                    <h3 style="margin:0 0 4px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;">International study</h3>
+                    <p style="margin:0;color:#37445b;font:13px/18px 'Segoe UI',Arial,sans-serif;">Past student selections include LMU Munich and the Max Planck Institute. CSE exchange options include Myongji University.</p>
+                  </td>
+                </tr></table>
+              </td>
+            </tr>
+            <tr class="programme-row-gap">
+              <td height="14" style="height:14px;font-size:0;line-height:0;">&nbsp;</td>
+              <td class="programme-divider" width="1" bgcolor="#cbdcf0" style="width:1px;font-size:0;line-height:0;">&nbsp;</td>
+              <td style="font-size:0;line-height:0;">&nbsp;</td>
+            </tr>
+            <tr class="programme-row">
+              <td class="programme-card" valign="middle" style="padding:0 14px 0 0;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;"><tr>
+                  <td class="programme-highlight-art" width="106" valign="middle" style="width:106px;">
+                    <img src="https://www.sharda.ac.in/attachments/happening_images/ieee-international-conference-computational-intelligence-systems-devices-iccisd-2026.webp" width="106" height="108" alt="A Sharda University IEEE computing conference" style="display:block;width:100%;height:108px;object-fit:cover;object-position:center 72%;border:0;border-radius:8px;color:#16215b;font:12px/15px Arial,sans-serif;">
+                  </td>
+                  <td class="programme-highlight-copy" valign="middle" style="padding:5px 0 5px 11px;">
+                    <h3 style="margin:0 0 4px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;">Student chapters</h3>
+                    <p style="margin:0;color:#37445b;font:13px/18px 'Segoe UI',Arial,sans-serif;">Meet peers and build technical skills through Sharda’s IEEE and Computer Society of India chapters.</p>
+                  </td>
+                </tr></table>
+              </td>
+              <td class="programme-gap programme-divider" width="1" bgcolor="#cbdcf0" style="width:1px;font-size:0;line-height:0;">&nbsp;</td>
+              <td class="programme-card" valign="middle" style="padding:0 0 0 14px;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;"><tr>
+                  <td class="programme-highlight-art" width="106" valign="middle" style="width:106px;">
+                    <img src="https://www.sharda.ac.in/attachments/happening_images/044A5878.JPG" width="106" height="108" alt="A participant receiving recognition at Sharda’s Technovation Hackathon" style="display:block;width:100%;height:108px;object-fit:cover;object-position:center 48%;border:0;border-radius:8px;color:#16215b;font:12px/15px Arial,sans-serif;">
+                  </td>
+                  <td class="programme-highlight-copy" valign="middle" style="padding:5px 0 5px 11px;">
+                    <h3 style="margin:0 0 4px;color:#16215b;font:700 15px/20px 'Poppins','Segoe UI',Arial,sans-serif;">Competition wins</h3>
+                    <p style="margin:0;color:#37445b;font:13px/18px 'Segoe UI',Arial,sans-serif;">Sharda CSE students have earned prizes at national events including Toycathon and Technovation.</p>
+                  </td>
+                </tr></table>
               </td>
             </tr>
           </table>
         </td></tr>
 
-        <tr><td class="section-pad" bgcolor="#ffffff" style="padding:0 30px 16px;">
+        <tr><td class="scholarship-pad" bgcolor="#ffffff" style="padding:0 16px 16px;">
           <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-            <td bgcolor="#0b2a5b" style="padding:13px 16px;border-left:4px solid #ffc72c;border-radius:7px;">
-              <h2 style="margin:0 0 4px;color:#ffc72c;font:700 16px/22px 'Poppins','Segoe UI',Arial,sans-serif;">Where could CSE take you?</h2>
-              <p style="margin:0;color:#ffffff;font:15px/21px 'Segoe UI',Arial,sans-serif;">Get mentoring, career guidance and placement support as you explore tech roles, startups or higher studies.</p>
+            <td align="center" bgcolor="#11224e" style="padding:8px 12px 9px;border-left:4px solid #ffc72c;border-radius:7px;text-align:center;">
+              <h2 style="margin:0;color:#ffffff;font:400 15px/20px 'Segoe UI',Arial,sans-serif;">
+                <span style="white-space:nowrap;">Get Upto</span>
+                <span style="display:inline-block;color:#ffc72c;white-space:nowrap;font:700 20px/27px Impact,'Arial Narrow','Poppins',Arial,sans-serif;text-transform:uppercase;"><span class="scholarship-number" style="display:inline-block;font-size:32px;line-height:34px;">100%</span> Scholarship</span>
+                <span style="display:inline-block;">for Meritorious Students</span>
+              </h2>
             </td>
           </tr></table>
         </td></tr>
