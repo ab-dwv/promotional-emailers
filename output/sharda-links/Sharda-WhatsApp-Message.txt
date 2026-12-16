@@ -1,0 +1,36 @@
+Hi {{first_name}}, 👋
+
+Here are answers to common questions about admissions and campus life at *Sharda University*.
+
+📝 You can *apply online* for 2027–28.
+https://www.sharda.ac.in/apply/?utm_source=SU_Website&utm_medium=Apply_Header&utm_campaign=SU_Admissions_2027
+
+📚 *Course brochures* include placement details.
+https://www.sharda.ac.in/connect/brochure
+
+💳 *2026 tuition fees* vary by course.
+https://www.sharda.ac.in/attachments/downloadcenter_files/Fee_Booklet_2026_-271.pdf
+
+🎓 Your marks could earn you a *scholarship*.
+https://www.sharda.ac.in/scholarship/
+
+🤖 *AI guides* cover business and engineering.
+https://www.sharda.ac.in/about/aiintegratedprogram
+
+🔬 We have *engineering and medical labs*.
+https://www.sharda.ac.in/campuslife/details/academic-facilities/academic-laboratories/
+
+💼 We help you find *summer internships*.
+https://www.sharda.ac.in/placements/
+
+🌍 Students from *95+ countries* study at Sharda.
+https://www.sharda.ac.in/about-us/
+
+🎭 You can choose from over 20 *student clubs*.
+https://www.sharda.ac.in/campuslife/details/academic-facilities/students-activities-center/
+
+🏏 *Campus sports* include cricket and football.
+https://www.sharda.ac.in/dsw/sports/
+
+📍 Our *360° tour* shows you around campus.
+https://www.sharda.ac.in/admissions/vtour/
