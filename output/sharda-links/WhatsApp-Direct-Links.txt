@@ -1,0 +1,14 @@
+Hi {{first_name}},
+*Sharda University admissions*
+
+*Brochures* https://www.sharda.ac.in/connect/brochure
+*2026 fees* https://www.sharda.ac.in/attachments/downloadcenter_files/Fee_Booklet_2026_-271.pdf
+*Scholarships* https://www.sharda.ac.in/scholarship/
+*AI programmes* https://www.sharda.ac.in/about/aiintegratedprogram
+*Internships* https://www.sharda.ac.in/placements/
+*About Sharda* https://www.sharda.ac.in/about-us/
+*Virtual tour* https://www.sharda.ac.in/admissions/vtour/
+*Labs* https://www.sharda.ac.in/campuslife/details/academic-facilities/academic-laboratories/
+*Student clubs* https://www.sharda.ac.in/campuslife/details/academic-facilities/students-activities-center/
+*Sports* https://www.sharda.ac.in/dsw/sports/
+*Apply online* https://www.sharda.ac.in/apply/?utm_source=SU_Website&utm_medium=Apply_Header&utm_campaign=SU_Admissions_2027

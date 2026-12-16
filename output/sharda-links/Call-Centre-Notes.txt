@@ -1,0 +1,17 @@
+﻿Sharda University admissions
+
+Email
+Use Sharda-Admissions-Links.html in your email editor's HTML import.
+Suggested subject — Your Sharda University admissions links
+Check that {{first_name}} and {{unsubscribe_link}} match the fields in your email platform. If the first name is missing, use “Hi there,”.
+
+WhatsApp
+Send Sharda-Admissions-Links.pdf as a document. Personalise the greeting in WhatsApp-Caption.txt and use it as the caption. The student can open the PDF and tap any row.
+For a text-only chat, personalise WhatsApp-Direct-Links.txt instead. It contains all 11 URLs and may take more than one screen.
+
+Before sending
+The application page is for 2027–28. The fee booklet provided is for 2026, so its link says “2026 fees”. Check that this is the intended booklet for your students.
+
+Link changes
+The original Google Drive file returned an access error during signed-out checks. “Brochures” opens Sharda's public directory of school brochures.
+The AI and internship fields were empty. “AI programmes” opens the university's AI guides, and “Internships” opens the placements page, which covers summer internships.

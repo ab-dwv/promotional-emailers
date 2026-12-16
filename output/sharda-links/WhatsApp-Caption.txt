@@ -1,0 +1,2 @@
+Hi {{first_name}},
+Here are your *Sharda University* admissions links. Open the PDF and tap any topic.
