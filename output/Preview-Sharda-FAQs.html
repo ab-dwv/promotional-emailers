@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sharda University | Admissions email previews</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#eaf0f7;color:#102e54;font:16px/1.45 'Segoe UI',Arial,sans-serif}
+    a{color:#114985;text-underline-offset:3px}a:hover{text-decoration:underline}
+    button,select{font:inherit;cursor:pointer;color:inherit}button{border:0;background:transparent}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #d68d00;outline-offset:2px}
+    .grid{display:grid;grid-template-columns:263px minmax(0,1fr);min-height:100vh}
+    aside{background:#fff;border-right:1px solid #cfdaea}
+    header{display:flex;align-items:center;justify-content:space-between;padding:11px 21px 13px;background:#0e3f83;border-bottom:4px solid #ffc72c;color:#fff}
+    header img{width:148px;display:block}
+    .small{font-size:13px;font-weight:600}
+    nav{padding:17px 14px 16px}
+    nav h2{margin:17px 0 5px;padding:0 12px;text-transform:uppercase;letter-spacing:1px;font-size:11px;color:#526881}
+    nav h2:first-child{margin-top:5px}
+    nav button{display:flex;gap:12px;align-items:baseline;width:100%;text-align:left;font-size:15px;font-weight:600;line-height:21px;padding:10px 12px;border-radius:6px}
+    nav span{font:600 13px 'Segoe UI',Arial,sans-serif;color:#4e739e;font-variant-numeric:tabular-nums}
+    nav button:hover{background:#f0f5fa}
+    nav button[aria-pressed=true]{background:#0e478f;color:white}
+    nav button[aria-pressed=true] span{color:#ffda59}
+    .setup{display:block;margin:0 25px 14px;padding-top:14px;border-top:1px solid #d6e1ee;font-size:14px;font-weight:600}
+    select{display:none}
+    section{background:white;border-bottom:1px solid #d0deed;padding:17px 24px 21px}
+    .tools, .subject{max-width:780px;margin:auto}
+    .tools,.switch{display:flex;align-items:center;justify-content:space-between}
+    .tools{gap:12px;margin-bottom:13px}
+    .switch{background:#eaf0f7;border-radius:8px;padding:3px}
+    .switch button{border-radius:6px;font-size:14px;font-weight:600;padding:6px 14px;display:flex;align-items:center;gap:7px}
+    svg{width:17px;height:17px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linejoin:round;stroke-linecap:round}
+    .switch button[aria-pressed=true]{background:white;color:#0e478f;box-shadow:0 1px 4px #0b2a5b25}
+    #open{display:flex;align-items:center;gap:5px;font-size:14px;font-weight:650;text-decoration:none}
+    #open:hover{text-decoration:underline}
+    h1{font-size:23px;line-height:1.3;letter-spacing:-.4px;margin:0 0 4px}
+    p{margin:0;color:#47617f;font-size:15px}
+    #proof{width:min(100%,780px);display:block;margin:0 auto}
+    #proof[data-size=Mobile]{width:min(100%,390px);margin:24px auto;box-shadow:0 6px 28px #102e541f}
+    @media(max-width:850px){
+      .grid{display:block}aside{border:none}nav{display:none}
+      header{padding:7px 16px;border-bottom-width:3px}header img{width:122px}
+      .list{display:flex;gap:12px;padding:12px 16px 0;align-items:center}
+      select{display:block;padding:8px 4px;font-size:15px;font-weight:600;background:white;flex:1;min-width:0;max-width:100%;border:1px solid #bfcede;border-radius:5px}
+      .setup{margin:0;padding:0;border:0}
+      section{padding:12px 16px 14px}.tools{margin-bottom:11px}
+      h1{font-size:20px}p{font-size:14px}
+      .switch button{padding:6px 10px}#proof[data-size=Mobile]{margin:16px auto}
+    }
+    @media(max-width:420px){.switch svg,#open svg{display:none}.switch button{padding-inline:9px}.setup,#open,.switch button{font-size:13px}}
+  </style>
+</head>
+<body>
+<div class="grid">
+  <aside>
+    <header><img src="Sharda-FAQ-Emailers/assets/logo.png" alt="Sharda University"><span class="small">11 emails</span></header>
+    <div class="list">
+      <nav aria-label="Admissions emails"></nav>
+      <select aria-label="Choose an email"></select>
+      <a class="setup" href="Sharda-FAQ-Emailers/Campaign-setup.txt" target="_blank" rel="noopener">Sending notes</a>
+    </div>
+  </aside>
+  <main>
+    <section aria-label="Email preview">
+      <div class="tools">
+        <div class="switch" role="group" aria-label="Preview size">
+          <button data-mode="Desktop"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10"/></svg>Desktop</button>
+          <button data-mode="Mobile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5.5" y="1.5" width="13" height="21" rx="2.5"/><path d="M11 19.5h2"/></svg>Mobile</button>
+        </div>
+        <a id="open" target="_blank" rel="noopener">Open HTML <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+      </div>
+      <div class="subject" aria-live="polite"><h1></h1><p></p></div>
+    </section>
+    <img id="proof" alt="">
+  </main>
+</div>
+<script>
+const emails = [
+  {
+    "num": "01",
+    "topic": "Why Sharda University",
+    "filename": "01-Why-Sharda.html",
+    "name": "Why-Sharda",
+    "section": "Applying to Sharda",
+    "subject": "Why choose Sharda University?",
+    "preview": "Meet the international student community at our Greater Noida campus.",
+    "question": "Why choose Sharda University?",
+    "cta": "Discover Sharda",
+    "url": "https://www.sharda.ac.in/about-us/",
+    "label": "Why Sharda",
+    "answer": "Join students from over 95 countries on our Greater Noida campus. NAAC has awarded Sharda University an A+ grade."
+  },
+  {
+    "num": "02",
+    "topic": "Application form link",
+    "filename": "02-Online-Application.html",
+    "name": "Online-Application",
+    "section": "Applying to Sharda",
+    "subject": "How to apply to Sharda University online",
+    "preview": "From choosing your programme to receiving your application number.",
+    "question": "How do I apply online?",
+    "cta": "Start application",
+    "url": "https://www.sharda.ac.in/apply/?utm_source=SU_Website&utm_medium=Apply_Header&utm_campaign=SU_Admissions_2027",
+    "label": "Online application",
+    "answer": "Fill in the form, confirm your programme and pay the application fee. We’ll send your application number by email and SMS."
+  },
+  {
+    "num": "03",
+    "topic": "Fee booklet",
+    "filename": "03-Course-Fees.html",
+    "name": "Course-Fees",
+    "section": "Applying to Sharda",
+    "subject": "Sharda University’s 2026 fee booklet",
+    "preview": "Look up your programme to estimate costs, then confirm the fees for your intake.",
+    "question": "What are the fees for my course?",
+    "cta": "View 2026 fees",
+    "url": "https://www.sharda.ac.in/attachments/downloadcenter_files/Fee_Booklet_2026_-271.pdf",
+    "label": "Course fees",
+    "answer": "Find your programme in the 2026 fee booklet to estimate your costs. Fees may change, so check the rates for your intake with our admissions team."
+  },
+  {
+    "num": "04",
+    "topic": "All Scholarship Criteria",
+    "filename": "04-Scholarships.html",
+    "name": "Scholarships",
+    "section": "Applying to Sharda",
+    "subject": "Could you qualify for a Sharda scholarship?",
+    "preview": "See which marks and entrance exam scores count for your programme.",
+    "question": "Can I get a scholarship?",
+    "cta": "Check eligibility",
+    "url": "https://www.sharda.ac.in/scholarship/",
+    "label": "Scholarships",
+    "answer": "Your marks or entrance exam results may qualify you for a tuition fee waiver. Check the criteria for your programme to see which scores count."
+  },
+  {
+    "num": "05",
+    "topic": "Course wise brochure with placement details",
+    "filename": "05-Course-Brochure.html",
+    "name": "Course-Brochure",
+    "section": "Courses & careers",
+    "subject": "Find placement details for your course at Sharda",
+    "preview": "Your course brochure brings programme and placement information together.",
+    "question": "Where can I check placements?",
+    "cta": "View brochure",
+    "url": "https://drive.google.com/file/d/1mMsKKypmONr3BlsSazy5_SdcR97-2ssj/view",
+    "label": "Course brochure",
+    "answer": "Open the brochure and find your course. You can review what you’ll study and check the placement details for that programme."
+  },
+  {
+    "num": "06",
+    "topic": "Artificial Intelligence Course Brochure & Information",
+    "filename": "06-AI-Programmes.html",
+    "name": "AI-Programmes",
+    "section": "Courses & careers",
+    "subject": "How does AI fit into your course at Sharda?",
+    "preview": "Explore the AI for All guide and brochures for engineering and business students.",
+    "question": "Where can I explore AI courses?",
+    "cta": "View AI guides",
+    "url": "https://www.sharda.ac.in/about/aiintegratedprogram",
+    "label": "AI programmes",
+    "answer": "Start with the AI for All guide, or open the engineering or business brochure to see how students use artificial intelligence in each field."
+  },
+  {
+    "num": "07",
+    "topic": "Information on LABS",
+    "filename": "07-Academic-Labs.html",
+    "name": "Academic-Labs",
+    "section": "Courses & careers",
+    "subject": "A look inside Sharda University’s labs",
+    "preview": "Explore practical learning in engineering, medicine, dentistry and mass communication.",
+    "question": "What labs are available?",
+    "cta": "Explore the labs",
+    "url": "https://www.sharda.ac.in/campuslife/details/academic-facilities/academic-laboratories/",
+    "label": "Academic labs",
+    "answer": "Sharda has labs for engineering, medicine, dentistry and mass communication. You can test ideas from class with guidance from your teachers."
+  },
+  {
+    "num": "08",
+    "topic": "Internships",
+    "filename": "08-Internships.html",
+    "name": "Internships",
+    "section": "Courses & careers",
+    "subject": "How to find a summer internship at Sharda",
+    "preview": "See how the placement team connects students with employers.",
+    "question": "How can I find an internship?",
+    "cta": "Explore placements",
+    "url": "https://www.sharda.ac.in/placements/",
+    "label": "Internships",
+    "answer": "Ask Sharda’s placement team about summer internships in your field. They connect you with employers and offer guidance on training projects."
+  },
+  {
+    "num": "09",
+    "topic": "Extra-Curricular Activity",
+    "filename": "09-Student-Clubs.html",
+    "name": "Student-Clubs",
+    "section": "Campus life",
+    "subject": "Which student clubs can you join at Sharda?",
+    "preview": "Explore more than 20 clubs, from photography and radio to technical societies.",
+    "question": "Which clubs can I join?",
+    "cta": "Explore clubs",
+    "url": "https://www.sharda.ac.in/campuslife/details/academic-facilities/students-activities-center/",
+    "label": "Student clubs",
+    "answer": "Choose from more than 20 clubs at Sharda. Try photography, get involved in radio or theatre, or join your school’s technical club."
+  },
+  {
+    "num": "10",
+    "topic": "Sports",
+    "filename": "10-Sports.html",
+    "name": "Sports",
+    "section": "Campus life",
+    "subject": "What sports can you play at Sharda?",
+    "preview": "Find a place to play cricket, football, badminton, basketball or volleyball.",
+    "question": "Which sports can I play?",
+    "cta": "Explore sports",
+    "url": "https://www.sharda.ac.in/dsw/sports/",
+    "label": "Sports",
+    "answer": "You can play cricket and football on the campus grounds. You’ll also find courts for badminton, basketball and volleyball."
+  },
+  {
+    "num": "11",
+    "topic": "Virtual Tour on Website",
+    "filename": "11-Virtual-Tour.html",
+    "name": "Virtual-Tour",
+    "section": "Campus life",
+    "subject": "Take a 360° tour of Sharda University",
+    "preview": "Explore our Greater Noida campus from your phone or computer.",
+    "question": "Can I visit campus virtually?",
+    "cta": "Take the virtual tour",
+    "url": "https://www.sharda.ac.in/admissions/vtour/",
+    "label": "Virtual tour",
+    "answer": "Yes. Explore our Greater Noida campus at your own pace from your phone or computer."
+  }
+];
+const $ = s => document.querySelector(s);
+const nav=$('nav'), list=$('select'),proof=$('#proof'), switches=[...document.querySelectorAll('[data-mode]')];
+const base='Sharda-FAQ-Emailers/';
+const buttons=[];
+emails.forEach((e,i)=>{
+  if(!i||e.section!==emails[i-1].section){
+     const group=document.createElement('h2');
+     group.textContent=e.section;nav.append(group);
+  }
+  const button=document.createElement('button');
+  const number=document.createElement('span');
+  number.textContent=e.num;button.append(number,e.label);
+  button.onclick=()=>show(i);
+  nav.append(button);buttons.push(button);
+  list.add(new Option(e.num+'   '+e.label,String(i)));
+});
+let current=0, mode=matchMedia('(max-width:600px)').matches?'Mobile':'Desktop';
+function show(i){
+  current=i;
+  list.value=String(i);
+  const e=emails[i];
+  buttons.forEach((b,n)=>b.setAttribute('aria-pressed',String(n===i)));
+  switches.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
+  $('h1').textContent=e.subject;
+  $('p').textContent=e.preview;
+  $('#open').href=base+e.filename;
+  proof.dataset.size=mode;
+  proof.src=base+'Previews/'+mode+'/'+e.filename.replace('.html','.png');
+  proof.alt=e.question+' '+e.answer+' '+e.cta;
+}
+switches.forEach(b=>b.onclick=()=>{mode=b.dataset.mode;show(current)});
+list.onchange=()=>show(list.selectedIndex);
+show(0);
+</script>
+</body>
+</html>

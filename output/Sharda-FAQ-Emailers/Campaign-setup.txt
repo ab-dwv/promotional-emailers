@@ -1,0 +1,79 @@
+﻿SHARDA UNIVERSITY
+Admissions FAQs  /  11 individual emailers
+
+Before sending
+
+• Import the numbered HTML file for the topic you want. Set the subject line in your email platform using the list below. Each file already contains the hidden preview text.
+• Map {UnsubscribeURL} to your email platform’s unsubscribe field and test it in a proof email.
+• Email 03 links to the supplied 2026 fee booklet. It is a guide. Check the applicable fees before using it for a later intake.
+• Email 05 keeps the Google Drive link from the Word file. A signed-out check returned HTTP 401. Confirm the intended recipients can access the file before sending.
+• Email 06 uses the original FAQ’s AI programme page because the Word file mentions an attachment but does not include it. Email 08 uses the original placements page because the Word file gives no internship URL.
+• The HTML uses the original hosted images. The assets folder contains copies for rehosting. The desktop and mobile previews show how the emails look with images enabled.
+
+Subjects, preview text and buttons
+
+01-Why-Sharda.html
+Subject     Why choose Sharda University?
+Preview     Meet the international student community at our Greater Noida campus.
+Button      Discover Sharda
+Link        https://www.sharda.ac.in/about-us/
+
+02-Online-Application.html
+Subject     How to apply to Sharda University online
+Preview     From choosing your programme to receiving your application number.
+Button      Start application
+Link        https://www.sharda.ac.in/apply/?utm_source=SU_Website&utm_medium=Apply_Header&utm_campaign=SU_Admissions_2027
+
+03-Course-Fees.html
+Subject     Sharda University’s 2026 fee booklet
+Preview     Look up your programme to estimate costs, then confirm the fees for your intake.
+Button      View 2026 fees
+Link        https://www.sharda.ac.in/attachments/downloadcenter_files/Fee_Booklet_2026_-271.pdf
+
+04-Scholarships.html
+Subject     Could you qualify for a Sharda scholarship?
+Preview     See which marks and entrance exam scores count for your programme.
+Button      Check eligibility
+Link        https://www.sharda.ac.in/scholarship/
+
+05-Course-Brochure.html
+Subject     Find placement details for your course at Sharda
+Preview     Your course brochure brings programme and placement information together.
+Button      View brochure
+Link        https://drive.google.com/file/d/1mMsKKypmONr3BlsSazy5_SdcR97-2ssj/view
+
+06-AI-Programmes.html
+Subject     How does AI fit into your course at Sharda?
+Preview     Explore the AI for All guide and brochures for engineering and business students.
+Button      View AI guides
+Link        https://www.sharda.ac.in/about/aiintegratedprogram
+
+07-Academic-Labs.html
+Subject     A look inside Sharda University’s labs
+Preview     Explore practical learning in engineering, medicine, dentistry and mass communication.
+Button      Explore the labs
+Link        https://www.sharda.ac.in/campuslife/details/academic-facilities/academic-laboratories/
+
+08-Internships.html
+Subject     How to find a summer internship at Sharda
+Preview     See how the placement team connects students with employers.
+Button      Explore placements
+Link        https://www.sharda.ac.in/placements/
+
+09-Student-Clubs.html
+Subject     Which student clubs can you join at Sharda?
+Preview     Explore more than 20 clubs, from photography and radio to technical societies.
+Button      Explore clubs
+Link        https://www.sharda.ac.in/campuslife/details/academic-facilities/students-activities-center/
+
+10-Sports.html
+Subject     What sports can you play at Sharda?
+Preview     Find a place to play cricket, football, badminton, basketball or volleyball.
+Button      Explore sports
+Link        https://www.sharda.ac.in/dsw/sports/
+
+11-Virtual-Tour.html
+Subject     Take a 360° tour of Sharda University
+Preview     Explore our Greater Noida campus from your phone or computer.
+Button      Take the virtual tour
+Link        https://www.sharda.ac.in/admissions/vtour/
