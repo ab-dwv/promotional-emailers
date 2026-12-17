@@ -11,12 +11,14 @@
   <xml><o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml>
   <style>
     body,table,td,h1,h2,p,a,span { font-family:Arial,sans-serif!important; }
-    .herohead,.faq-word,.question,.num { font-weight:700!important; }
+    .herohead,.herohead span { font-family:Georgia,'Times New Roman',serif!important; }
+    .question,.num { font-weight:700!important; }
     .copy { padding-bottom:16px!important; }
   </style>
   <![endif]-->
   <!--[if !mso]><!-->
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;display=swap" rel="stylesheet">
   <!--<![endif]-->
   <style>
     body,table,td,p,a,h1,h2 { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%; }
@@ -37,13 +39,13 @@
     @media screen and (max-width:700px) {
       .inside { padding-left:23px!important; }
       .wordmark img { width:134px!important; }
-      .herohead { font-size:39px!important; }
+      .herohead { font-size:36px!important; }
       .tagline { font-size:16px!important; }
     }
     @media screen and (max-width:540px) {
       .inside { padding-left:15px!important; }
       .wordmark img { width:80px!important; }
-      .herohead { font-size:23px!important; }
+      .herohead { font-size:21px!important; }
       .tagline { font-size:12px!important; }
     }
     @media screen and (max-width:700px) {
@@ -68,14 +70,11 @@
     @media screen and (max-width:700px) {
       .inside { padding-left:4.85vw!important; }
       .wordmark img { width:24.9vw!important; }
-      .herohead { font-size:7.28vw!important; }
+      .herohead { font-size:6.7vw!important; }
       .tagline { font-size:2.72vw!important; }
     }
     @media screen and (max-width:440px) {
       .tagline { font-size:12px!important; }
-    }
-    @media screen and (max-width:365px) {
-      .herohead { margin:.29em 0 .51em!important; }
     }
   </style>
   <style>
@@ -83,16 +82,8 @@
     @supports (container-type:inline-size) and (font-size:1cqi) {
       .inside { container-type:inline-size;padding-left:10.3%!important; }
       .wordmark img { width:59cqi!important; }
-      .herohead { font-size:17.3cqi!important; }
+      .herohead { font-size:15.9cqi!important; }
       .tagline { font-size:clamp(12px,6.44cqi,19px)!important; }
-    }
-    @container (max-width:155px) {
-      .herohead { margin:.29em 0 .51em!important; }
-    }
-    .faq-word { position:relative; }
-    .faq-word:after {
-      content:'';position:absolute;bottom:-.13em;left:0;
-      border-top:.14em solid #ffcf42;border-right:.22em solid transparent;
     }
     .paper {
       background-image:linear-gradient(90deg,rgba(25,66,197,0) 68%,#1942c5 100%),
@@ -123,7 +114,7 @@
                   <div class="wordmark">
                     <img src="https://admissions.sharda.ac.in/img/logo.png" width="174" alt="Sharda University" style="display:block;width:174px;height:auto;border:0;color:#ffffff;font:700 16px/22px Arial,sans-serif;">
                   </div>
-                  <h1 class="herohead" style="margin:.48em 0 .64em;font:700 51px/1.08 'DM Sans','Segoe UI',Arial,sans-serif;letter-spacing:-.04em;color:#ffffff;">Admissions <br><span class="faq-word" style="display:block;width:2.36em;max-width:100%;margin-top:.09em;padding:0 0 .04em;border-radius:.2em .2em .2em 0;background-color:#ffcf42;color:#101f54;font-size:2.23em;line-height:1;font-weight:800;letter-spacing:-.045em;text-align:center;">FAQ</span></h1>
+                  <h1 class="herohead" style="margin:.78em 0 .62em;font:400 47px/1.1 'DM Serif Display',Georgia,'Times New Roman',serif;letter-spacing:-.025em;color:#ffffff;">Admissions <br><span style="font-style:italic;font-size:1.4em;line-height:1.05;color:#ffda62;">FAQ</span></h1>
                   <p class="tagline" style="margin:0;max-width:95%;font:400 19px/1.25 'DM Sans','Segoe UI',Arial,sans-serif;letter-spacing:-.2px;color:#ffffff;">How to apply, what it costs and where to stay.</p>
                 </div>
               </td>
