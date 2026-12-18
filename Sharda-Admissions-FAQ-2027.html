@@ -12,15 +12,16 @@
   <xml><o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml>
   <style>
     table { border-collapse:collapse; }
-    body, td, h1, h2, h3, p, a, span { font-family:Arial,sans-serif!important; }
-    .flourish, .accent { font-family:Georgia,serif!important; }
+    body, td, h1, h2, p, a, span { font-family:Arial,sans-serif!important; }
+    .flourish { font-family:Georgia,serif!important; }
     .headcopy { padding-bottom:40px!important; }
     .headline { font-size:55px!important; }
     .action { mso-line-height-rule:exactly; }
+    .arrow { mso-padding-alt:0 6px; width:24px!important; }
   </style>
   <![endif]-->
   <style>
-    body, table, td, p, h1, h2, h3, a { -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; }
+    body, table, td, p, h1, h2, a { -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; }
     table, td { mso-table-lspace:0pt; mso-table-rspace:0pt; }
     img { -ms-interpolation-mode:bicubic; }
     a[x-apple-data-detectors] { color:inherit!important; text-decoration:none!important; }
@@ -44,35 +45,34 @@
       .portrait-pad { padding:5vw 5.6vw 6vw 0!important; }
       .year { font-size:2.55vw!important; letter-spacing:.29vw!important; }
     }
-    .half .answer { min-height:46px; }
+    .number { font-variant-numeric:tabular-nums; }
+    .action .arrow {
+      background-image:linear-gradient(140deg,#3478ed,#1648bc);
+      box-shadow:0 2px 5px #153e9229;
+    }
+    .gold .arrow { background-image:linear-gradient(140deg,#1b418d,#0d2665); }
+    .action:hover, .action:focus { background-color:#174cba!important; color:#ffffff!important; }
+    .action:hover .arrow, .action:focus .arrow { background:#ffffff!important; color:#174cba!important; }
+    .gold:hover, .gold:focus { background-color:#ffbc16!important; color:#102858!important; }
+    .gold:hover .arrow, .gold:focus .arrow { background:#102858!important; color:#ffffff!important; }
     @media screen and (max-width:700px) {
-      .section { padding:0 5.5vw!important; }
-      .number { width:38px!important; }
-      .destination { width:172px!important; padding-left:12px!important; }
+      .faq { padding:4px 4.5vw 0!important; }
+      .number { width:36px!important; }
+      .destination { padding-left:14px!important; }
     }
     @media screen and (max-width:600px) {
-      .entry { padding:16px 0 9px!important; }
-      .section { padding:0 5vw!important; }
-      .number { width:35px!important; font-size:19px!important; line-height:22px!important; }
-      .description, .destination, .half { display:block!important; width:auto!important; }
-      .destination { text-align:left!important; padding:1px 0 0!important; }
-      .gutter { display:block!important; width:100%!important; height:16px!important; }
-      .half .answer { min-height:0; }
-      .split { padding:16px 0 9px!important; }
-      .section-title { padding:9px 0 7px!important; }
-      .topic { font-size:28px!important; line-height:34px!important; letter-spacing:-1px!important; }
-      .accent { font-size:30px!important; line-height:34px!important; letter-spacing:-1px!important; }
-      .question { font-size:19px!important; line-height:23px!important; }
-      .answer { font-size:16px!important; line-height:22px!important; }
-      .swoop { height:32px!important; }
-      .action { font-size:16px!important; }
-      .destination table { margin:12px 0 6px!important; }
+      .faq { padding:0 5vw!important; }
+      .entry { padding:19px 0!important; }
+      .number { width:36px!important; font-size:19px!important; line-height:23px!important; }
+      .description, .destination { display:block!important; width:auto!important; }
+      .destination { padding:13px 0 0!important; text-align:left!important; }
+      .question { font-size:19px!important; line-height:23px!important; text-wrap:balance; }
+      .answer { line-height:22px!important; }
     }
     @media screen and (max-width:374px) {
       .number { width:31px!important; font-size:18px!important; }
-      .topic { font-size:24px!important; }
-      .accent { font-size:26px!important; }
       .question { font-size:18px!important; line-height:22px!important; }
+      .entry { padding:16px 0!important; }
     }
   </style>
   <!-- Artwork and motion are optional. The copy and links work with just their inline styles. -->
@@ -89,44 +89,23 @@
     .glints { position:relative; }
     .portrait img { position:relative; }
     .hero:after { width:100%; height:15%; left:0; bottom:-1px; background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 720 68%22 fill=%22none%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M-3 23C135 74 267 61 426 26C572-6 663-7 730 14V78H-3Z%22 fill=%22%23ffca3e%22/%3E%3Cpath d=%22M-3 16C147 73 289 60 453 27C556 7 651 1 729 25V80H-3Z%22 fill=%22%23fff%22/%3E%3C/svg%3E") center bottom/100% 100% no-repeat; }
-    .hero:after { box-shadow:inset 0 -3px #ffffff; }
+    .hero { border-bottom:2px solid #ffffff; background-clip:padding-box; }
     .headline { position:relative; }
     .headline:after { width:11%; height:20%; left:56%; top:37%; background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 30 36%22 fill=%22none%22 %3E%3Cpath fill=%22%23ffcb37%22 d=%22M15 0Q16 16 30 18Q16 19 15 36Q13 19 0 18Q14 16 15 0%22/%3E%3C/svg%3E") center/contain no-repeat; transform:rotate(15deg); }
     .flourish { position:relative; display:inline-block; }
     .flourish:after { bottom:-.31em; left:0; width:100%; height:.32em; background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 24%22 fill=%22none%22 %3E%3Cpath d=%22M5 19Q138 -9 296 10Q300 12 295 13Q148 4 8 23Q1 24 5 19Z%22 fill=%22%23ffcc3c%22/%3E%3C/svg%3E") center/contain no-repeat; transform:rotate(-1deg); transform-origin:left; }
   </style>
   <style>
-    .section-title { background-repeat:no-repeat; background-size:auto 100%; background-position:right center; }
-    .courses { background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 184 76%22 fill=%22none%22 %3E%3Cpath d=%22M2 37C23 61 52 63 58 40C62 22 35 24 40 41C44 55 69 56 89 36%22 stroke=%22%2376a4f8%22 stroke-width=%222.5%22 stroke-linecap=%22round%22 stroke-dasharray=%223 7%22/%3E%3Cg stroke=%22%231748b6%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 stroke-width=%222.8%22 transform=%22rotate(-13,133,36)%22%3E%3Cpath d=%22M109 31V54Q135 71 159 54V31%22 fill=%22%23d8eaff%22/%3E%3Cpath d=%22M92 26L135 8L178 26L135 45Z%22 fill=%22%23ffd048%22/%3E%3Cpath d=%22M170 54V32L136 26%22/%3E%3Cpath d=%22M166 63L168 53Q170 50 172 53L175 63Z%22 fill=%22%23ffc838%22/%3E%3Cpath d=%22M133 26H137%22 stroke-width=%224%22/%3E%3C/g%3E%3Cpath d=%22M86 11L91 18M97 3L99 11M78 23L86 25%22 stroke=%22%23ffb914%22 stroke-width=%223.5%22 stroke-linecap=%22round%22/%3E%3C/svg%3E"); }
-    .fees { background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 184 76%22 fill=%22none%22 %3E%3Cpath d=%22M2 37C23 61 52 63 58 40C62 22 35 24 40 41C44 55 69 56 89 36%22 stroke=%22%2376a4f8%22 stroke-width=%222.5%22 stroke-linecap=%22round%22 stroke-dasharray=%223 7%22/%3E%3Cg stroke=%22%231748b6%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 stroke-width=%222.8%22 transform=%22rotate(11,133,36)%22%3E%3Crect x=%2298%22 y=%2226%22 width=%2270%22 height=%2240%22 rx=%225%22 fill=%22%23ffd04a%22/%3E%3Cpath fill=%22%23fff%22 d=%22M99 27L132 3Q134 2 136 4L168 27L135 55Z%22/%3E%3Cpath d=%22M111 36V13H156V36L135 55Z%22 fill=%22%23fff%22/%3E%3Cpath d=%22M99 27L125 48M167 27L143 48%22/%3E%3Cpath d=%22M100 64L130 43Q134 40 138 43L167 64%22 fill=%22%23ffcf43%22/%3E%3Cpath d=%22M120 23H146M120 30H141%22 stroke=%22%236992f2%22/%3E%3C/g%3E%3Cpath d=%22M163 7L165 14M178 12L174 17M182 24L176 25%22 stroke=%22%23ffb914%22 stroke-width=%223.5%22 stroke-linecap=%22round%22/%3E%3C/svg%3E"); }
-    .life { background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 184 76%22 fill=%22none%22 %3E%3Cpath d=%22M2 37C23 61 52 63 58 40C62 22 35 24 40 41C44 55 69 56 89 36%22 stroke=%22%2376a4f8%22 stroke-width=%222.5%22 stroke-linecap=%22round%22 stroke-dasharray=%223 7%22/%3E%3Cg stroke=%22%231748b6%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 stroke-width=%222.8%22 transform=%22rotate(-23,135,37)%22%3E%3Ccircle cx=%22134%22 cy=%2237%22 r=%2230%22 fill=%22%23ffd046%22/%3E%3Cpath d=%22M134 8V66M104 37H164M114 16C128 26 128 47 114 58M154 16C140 26 140 47 154 58%22/%3E%3C/g%3E%3Cpath d=%22M162 10L167 4M169 20L177 15M171 29L180 29%22 stroke=%22%23ffb914%22 stroke-width=%223.5%22 stroke-linecap=%22round%22/%3E%3C/svg%3E"); }
-    .swoop-in { background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 720 58%22 fill=%22none%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M-1 22C164-28 351 74 533 36Q641 15 721 20V60H-1Z%22 fill=%22%23eef5ff%22/%3E%3C/svg%3E") center bottom/100% 100% no-repeat; }
-    .swoop-out { background:#eef5ff url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 720 58%22 fill=%22none%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M-1 19C207 110 525-54 721 31V60H-1Z%22 fill=%22white%22/%3E%3C/svg%3E") center bottom/100% 100% no-repeat; }
-    .number { font-variant-numeric:tabular-nums; }
-    .link:hover { color:#0a266c!important; }
-    .link:hover .label, .link:focus .label { text-decoration:underline; text-underline-offset:4px; }
-    .gold:hover { background-color:#ffdc72!important; }
-    @media screen and (max-width:560px) {
-      .section-title { background-size:23% auto; }
+    .landscape {
+      height:175px; border-top:2px solid #ffffff;
+      background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 720 56%22 fill=%22none%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 0H720V38Q573-6 342 32Q140 66 0 11Z%22 fill=%22%23ffcb40%22/%3E%3Cpath d=%22M0 0H720V28Q562-6 322 31Q121 63 0 24Z%22 fill=%22%23fff%22/%3E%3C/svg%3E") center -1px/100% 46px no-repeat,
+        url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 420 320%22 fill=%22none%22 %3E%3Cdefs%3E%3Cpattern id=%22p%22 width=%2228%22 height=%2234%22 patternUnits=%22userSpaceOnUse%22%3E%3Cpath d=%22M5 8h15v18H5z%22 fill=%22%23102d7c%22 stroke=%22%2388b4ff%22 stroke-width=%221.4%22/%3E%3Cpath d=%22M12 8v18%22 stroke=%22%2388b4ff%22/%3E%3C/pattern%3E%3C/defs%3E%3Ccircle cx=%22240%22 cy=%22159%22 r=%22128%22 fill=%22%23ffce44%22/%3E%3Cpath d=%22M53 97h100m131-32h94M9 154h158m146-32h96%22 stroke=%22%23f1f7ff%22 stroke-width=%222.5%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M72 43q10 0 13 8q2-12 14-14M36 76q7 0 10 5q3-9 11-10m298-31q8 0 10 6q3-8 11-9%22 stroke=%22%23a9d8ff%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3Cg stroke=%22%23b9dbff%22 stroke-width=%222%22 stroke-linejoin=%22round%22%3E%3Cg transform=%22matrix(1 .44 0 1 273 87)%22%3E%3Cpath fill=%22%23143a91%22 d=%22M0 0h77v233H0z%22/%3E%3Cpath fill=%22url(%23p)%22 d=%22M6 18h64v193H6z%22 stroke=%22none%22/%3E%3Cpath fill=%22%233e75e1%22 d=%22M-5 0h86v9H-5z%22/%3E%3Cpath d=%22M48 9v200M29 9v200%22/%3E%3C/g%3E%3Cg transform=%22matrix(1 -.18 0 1 115 115)%22%3E%3Cpath fill=%22%233264cb%22 d=%22M0 0h158v233H0z%22/%3E%3Cpath fill=%22url(%23p)%22 d=%22M10 17h138v196H10z%22 stroke=%22none%22/%3E%3Cpath d=%22M34 42h13v18H34zm83 68h15v18h-15z%22 fill=%22%23ffe18a%22 stroke=%22none%22/%3E%3Cpath fill=%22%231c439e%22 d=%22M64 8h33v222H64z%22/%3E%3Cpath d=%22M76 10v219M86 10v219M64 61h33M64 95h33M64 129h33M64 163h33%22/%3E%3Cpath fill=%22%2310275e%22 d=%22M24 -43h114V0H24z%22/%3E%3Ctext text-anchor=%22middle%22 x=%2281%22 y=%22-21%22 font-family=%22Georgia,serif%22 font-size=%2221%22 fill=%22%23fff%22 stroke=%22none%22%3ESHARDA%3C/text%3E%3Ctext text-anchor=%22middle%22 x=%2281%22 y=%22-7%22 font-family=%22Arial,sans-serif%22 letter-spacing=%222.6%22 font-size=%2210%22 fill=%22%23fff%22 stroke=%22none%22%3EUNIVERSITY%3C/text%3E%3Cpath fill=%22%234787ed%22 d=%22M-6 0h164v9H-6z%22/%3E%3C/g%3E%3Cpath d=%22M9 302V204l46-29 80 14v115Z%22 fill=%22%232455b8%22/%3E%3Cpath d=%22M11 210L57 183v117M57 184l78 11%22 fill=%22%23112e77%22/%3E%3Cpath fill=%22url(%23p)%22 d=%22M61 201h67v88H61zM285 170l135-23v146H285z%22/%3E%3Cpath fill=%22%232b59ba%22 d=%22M275 170l145-27v17l-145 25zM283 223l137-23v14l-137 21z%22/%3E%3Cpath fill=%22%23133888%22 d=%22M145 303v-76l68-23 69 16v83z%22/%3E%3Cpath fill=%22%23376fd7%22 d=%22M135 222l77-26 79 19v12l-79-17-77 25Z%22/%3E%3Cpath d=%22M160 230v64m17-70v70m16-74v74m20-83v88m20-83v80m21-76v78m18-74v74%22/%3E%3Cpath d=%22M0 309Q102 264 248 289Q358 268 424 281V324H0Z%22 stroke=%22none%22 fill=%22%230c2466%22/%3E%3Cpath d=%22M10 301Q79 274 151 283M264 290Q379 261 422 275%22/%3E%3Cpath fill=%22%23366ad6%22 d=%22M71 274c-38-5-30-63-14-80Q70 172 83 195c20 29 19 77-12 79Zm248-6c-27-5-24-42-9-69 7-13 18-11 25 0 16 27 21 67-16 69Z%22/%3E%3Cpath d=%22M71 220v69m0-41-13-13m13 5 9-8m240-12v61m0-30 13-14m-13 6-11-13%22/%3E%3Cpath d=%22M225 282q-71 12-19 21t45 19H129q-9-27 96-40Z%22 stroke=%22none%22 fill=%22%23ffcf46%22/%3E%3C/g%3E%3C/svg%3E") right bottom/30% auto no-repeat,
+        url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 525 154%22 fill=%22none%22%3E%3Cpath d=%22M-5 126C65 72 157 175 238 101C269 73 233 56 213 74C182 104 274 154 363 91L413 55%22 stroke=%22%23a3cbff%22 stroke-width=%222.4%22 stroke-dasharray=%226 9%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M391 38L482 12L446 79L430 52Z%22 fill=%22%23ffe8a1%22/%3E%3Cpath d=%22M430 52L482 12L446 79Z%22 fill=%22%23ffcb39%22/%3E%3Cpath d=%22M419 49L482 12L430 52L421 70Z%22 fill=%22%23e7f3ff%22/%3E%3Cpath d=%22M421 70L430 52L435 61Z%22 fill=%22%23f1a712%22/%3E%3Cpath d=%22M104 57Q105 69 117 70Q105 72 104 85Q102 72 91 70Q102 68 104 57ZM330 114Q331 122 338 123Q331 124 330 132Q329 124 322 123Q329 122 330 114Z%22 fill=%22%23ffcf43%22/%3E%3C/svg%3E") left bottom/69% auto no-repeat,
+        linear-gradient(115deg,#0b276b,#194bc4);
+      background-clip:padding-box;
     }
-    @media screen and (max-width:395px) {
-      .fees { background-size:19% auto; }
-    }
-  </style>
-  <style>
-    .tour { position:relative; padding:78px 46% 40px 42px!important; background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 420 320%22 fill=%22none%22 %3E%3Cdefs%3E%3Cpattern id=%22p%22 width=%2228%22 height=%2234%22 patternUnits=%22userSpaceOnUse%22%3E%3Cpath d=%22M5 8h15v18H5z%22 fill=%22%23102d7c%22 stroke=%22%2388b4ff%22 stroke-width=%221.4%22/%3E%3Cpath d=%22M12 8v18%22 stroke=%22%2388b4ff%22/%3E%3C/pattern%3E%3C/defs%3E%3Ccircle cx=%22240%22 cy=%22159%22 r=%22128%22 fill=%22%23ffce44%22/%3E%3Cpath d=%22M53 97h100m131-32h94M9 154h158m146-32h96%22 stroke=%22%23f1f7ff%22 stroke-width=%222.5%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M72 43q10 0 13 8q2-12 14-14M36 76q7 0 10 5q3-9 11-10m298-31q8 0 10 6q3-8 11-9%22 stroke=%22%23a9d8ff%22 stroke-width=%223%22 stroke-linecap=%22round%22/%3E%3Cg stroke=%22%23b9dbff%22 stroke-width=%222%22 stroke-linejoin=%22round%22%3E%3Cg transform=%22matrix(1 .44 0 1 273 87)%22%3E%3Cpath fill=%22%23143a91%22 d=%22M0 0h77v233H0z%22/%3E%3Cpath fill=%22url(%23p)%22 d=%22M6 18h64v193H6z%22 stroke=%22none%22/%3E%3Cpath fill=%22%233e75e1%22 d=%22M-5 0h86v9H-5z%22/%3E%3Cpath d=%22M48 9v200M29 9v200%22/%3E%3C/g%3E%3Cg transform=%22matrix(1 -.18 0 1 115 115)%22%3E%3Cpath fill=%22%233264cb%22 d=%22M0 0h158v233H0z%22/%3E%3Cpath fill=%22url(%23p)%22 d=%22M10 17h138v196H10z%22 stroke=%22none%22/%3E%3Cpath d=%22M34 42h13v18H34zm83 68h15v18h-15z%22 fill=%22%23ffe18a%22 stroke=%22none%22/%3E%3Cpath fill=%22%231c439e%22 d=%22M64 8h33v222H64z%22/%3E%3Cpath d=%22M76 10v219M86 10v219M64 61h33M64 95h33M64 129h33M64 163h33%22/%3E%3Cpath fill=%22%2310275e%22 d=%22M24 -43h114V0H24z%22/%3E%3Ctext text-anchor=%22middle%22 x=%2281%22 y=%22-21%22 font-family=%22Georgia,serif%22 font-size=%2221%22 fill=%22%23fff%22 stroke=%22none%22%3ESHARDA%3C/text%3E%3Ctext text-anchor=%22middle%22 x=%2281%22 y=%22-7%22 font-family=%22Arial,sans-serif%22 letter-spacing=%222.6%22 font-size=%2210%22 fill=%22%23fff%22 stroke=%22none%22%3EUNIVERSITY%3C/text%3E%3Cpath fill=%22%234787ed%22 d=%22M-6 0h164v9H-6z%22/%3E%3C/g%3E%3Cpath d=%22M9 302V204l46-29 80 14v115Z%22 fill=%22%232455b8%22/%3E%3Cpath d=%22M11 210L57 183v117M57 184l78 11%22 fill=%22%23112e77%22/%3E%3Cpath fill=%22url(%23p)%22 d=%22M61 201h67v88H61zM285 170l135-23v146H285z%22/%3E%3Cpath fill=%22%232b59ba%22 d=%22M275 170l145-27v17l-145 25zM283 223l137-23v14l-137 21z%22/%3E%3Cpath fill=%22%23133888%22 d=%22M145 303v-76l68-23 69 16v83z%22/%3E%3Cpath fill=%22%23376fd7%22 d=%22M135 222l77-26 79 19v12l-79-17-77 25Z%22/%3E%3Cpath d=%22M160 230v64m17-70v70m16-74v74m20-83v88m20-83v80m21-76v78m18-74v74%22/%3E%3Cpath d=%22M0 309Q102 264 248 289Q358 268 424 281V324H0Z%22 stroke=%22none%22 fill=%22%230c2466%22/%3E%3Cpath d=%22M10 301Q79 274 151 283M264 290Q379 261 422 275%22/%3E%3Cpath fill=%22%23366ad6%22 d=%22M71 274c-38-5-30-63-14-80Q70 172 83 195c20 29 19 77-12 79Zm248-6c-27-5-24-42-9-69 7-13 18-11 25 0 16 27 21 67-16 69Z%22/%3E%3Cpath d=%22M71 220v69m0-41-13-13m13 5 9-8m240-12v61m0-30 13-14m-13 6-11-13%22/%3E%3Cpath d=%22M225 282q-71 12-19 21t45 19H129q-9-27 96-40Z%22 stroke=%22none%22 fill=%22%23ffcf46%22/%3E%3C/g%3E%3C/svg%3E") right bottom/47% auto no-repeat,linear-gradient(115deg,#0b276b,#194bc4) #102d7e; }
-    .tour:before { content:""; position:absolute; top:-1px; left:0; width:100%; height:54px; background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 720 56%22 fill=%22none%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 0H720V38Q573-6 342 32Q140 66 0 11Z%22 fill=%22%23ffcb40%22/%3E%3Cpath d=%22M0 0H720V28Q562-6 322 31Q121 63 0 24Z%22 fill=%22%23fff%22/%3E%3C/svg%3E") top center/100% 100% no-repeat; }
-    .visit:hover { background-color:#ffdc78!important; }
-    @media screen and (max-width:690px) {
-      .tour { padding:64px 45% 32px 5.5vw!important; }
-      .tour .question { font-size:26px!important; line-height:29px!important; }
-      .tour .accent { font-size:30px!important; line-height:33px!important; }
-    }
-    @media screen and (max-width:560px) {
-      .tour { padding:54px 6% 46vw 5vw!important; background-size:62% auto,100% 100%; }
-      .tour:before { height:36px; }
-      .tour .question { font-size:28px!important; line-height:31px!important; }
-      .tour .accent { font-size:31px!important; line-height:35px!important; }
+    @media screen and (max-width:720px) {
+      .landscape { height:24.3vw; background-size:100% 6.4vw,30% auto,69% auto,100% 100%; }
     }
   </style>
   <style>
@@ -151,11 +130,10 @@
       .glints:before { animation:reply 5.5s -2.4s ease-in-out infinite; }
       .headline:after { animation:glimmer 4.6s ease-in-out infinite; }
       .flourish:after { animation:stroke 1s .2s cubic-bezier(.22,.7,.22,1) backwards; }
-      .action, .arrow { transition:transform .28s ease-out, color .28s, background-color .28s; }
-      .action .arrow { display:inline-block; }
-      .action:hover .arrow, .action:focus .arrow { transform:translateX(4px); }
-      .section-title { transition:background-position .5s ease-in-out; }
-      .section-title:hover { background-position:98% center; }
+      .action, .arrow { transition:background-color .22s ease,color .22s ease,box-shadow .22s ease; }
+      .action:hover, .action:focus { box-shadow:0 5px 14px #14378322; }
+      .arrow span { display:inline-block; transition:transform .25s ease; }
+      .action:hover .arrow span, .action:focus .arrow span { transform:rotate(-35deg); }
     }
   </style>
 </head>
@@ -190,191 +168,187 @@
           </table>
         </td></tr>
 
-        <!-- The questions are grouped by topic. All eleven links are live HTML. -->
-
-        <tr><td class="section" align="left" bgcolor="#ffffff" style="padding:0 42px;">
-            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-              <tr><td class="section-title courses" style="padding:12px 0 15px;">
-                <h2 class="topic" style="margin:0;color:#102865;font:700 34px/42px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-1.4px;">Courses <em class="accent" style="font:italic 400 37px/42px Georgia,serif;color:#174bb7;letter-spacing:-1.4px;">&amp; careers</em></h2>
-              </td></tr>
-              <tr><td class="entry" style="padding:20px 0;border-bottom:1px solid #dce6f5;">
+        <tr><td class="faq" align="left" bgcolor="#ffffff" style="padding:6px 36px 0;">
+          <table role="list" width="100%" cellpadding="0" cellspacing="0" border="0">
+            <tr role="listitem">
+              <td class="entry" style="padding:20px 0;border-bottom:1px solid #dfe8f5;">
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                   <tr>
-                    <td class="number" width="43" valign="top" style="width:43px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;letter-spacing:-.6px;">01</td>
-                    <td class="description" valign="middle" align="left">
-                      <h3 class="question" style="margin:0;color:#132758;font:700 20px/25px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">Where can I find course and placement details?</h3>
+                    <td class="number" width="42" valign="top" style="width:42px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;">01</td>
+                    <td class="description" align="left" valign="middle">
+                      <h2 class="question" style="margin:0;color:#132758;font:700 19px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">Where can I find course and placement details?</h2>
                       <p class="answer" style="margin:5px 0 0;color:#495875;font:400 16px/23px 'Segoe UI',Arial,Helvetica,sans-serif;">Explore course-wise brochures and placement information.</p>
                     </td>
-                    <td class="destination" align="right" valign="middle" width="174" style="padding-left:15px;">
-                      <a class="action link" href="https://drive.google.com/file/d/1mMsKKypmONr3BlsSazy5_SdcR97-2ssj/view" target="_blank" rel="noopener" style="display:inline-block;padding:10px 0;color:#164fc9;font:700 15px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;text-decoration:none;"><span class="label">View Brochures</span>&nbsp; <span class="arrow" aria-hidden="true" style="font:400 22px/0 Calibri,Arial,sans-serif;vertical-align:-1px;">&#8594;</span></a>
+                    <td class="destination" width="202" align="right" valign="middle" style="padding-left:20px;">
+                      <a class="action" href="https://drive.google.com/file/d/1mMsKKypmONr3BlsSazy5_SdcR97-2ssj/view" target="_blank" rel="noopener" style="display:inline-block;background-color:#eaf2ff;border-radius:32px;padding:5px;text-align:center;white-space:nowrap;text-decoration:none;color:#143e9a;font:700 15px/36px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;"><span class="label" style="display:inline-block;width:156px;vertical-align:top;">View Brochures</span><span class="arrow" aria-hidden="true" style="display:inline-block;vertical-align:top;width:36px;height:36px;border-radius:50%;background-color:#1956c8;color:#ffffff;font:400 23px/35px Calibri,Arial,sans-serif;"><span>&#8594;</span></span></a>
                     </td>
                   </tr>
                 </table>
-              </td></tr>
-              <tr><td class="entry" style="padding:20px 0;border-bottom:1px solid #dce6f5;">
+              </td>
+            </tr>
+            <tr role="listitem">
+              <td class="entry" style="padding:20px 0;border-bottom:1px solid #dfe8f5;">
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                   <tr>
-                    <td class="number" width="43" valign="top" style="width:43px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;letter-spacing:-.6px;">02</td>
-                    <td class="description" valign="middle" align="left">
-                      <h3 class="question" style="margin:0;color:#132758;font:700 20px/25px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">What AI courses are offered?</h3>
+                    <td class="number" width="42" valign="top" style="width:42px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;">02</td>
+                    <td class="description" align="left" valign="middle">
+                      <h2 class="question" style="margin:0;color:#132758;font:700 19px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">What AI courses are offered?</h2>
                       <p class="answer" style="margin:5px 0 0;color:#495875;font:400 16px/23px 'Segoe UI',Arial,Helvetica,sans-serif;">Refer to the AI course brochure for programme information.</p>
                     </td>
-                    <td class="destination" align="right" valign="middle" width="174" style="padding-left:15px;">
-                      <a class="action link" href="https://www.sharda.ac.in/about/aiintegratedprogram" target="_blank" rel="noopener" style="display:inline-block;padding:10px 0;color:#164fc9;font:700 15px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;text-decoration:none;"><span class="label">View AI Brochure</span>&nbsp; <span class="arrow" aria-hidden="true" style="font:400 22px/0 Calibri,Arial,sans-serif;vertical-align:-1px;">&#8594;</span></a>
+                    <td class="destination" width="202" align="right" valign="middle" style="padding-left:20px;">
+                      <a class="action" href="https://www.sharda.ac.in/about/aiintegratedprogram" target="_blank" rel="noopener" style="display:inline-block;background-color:#eaf2ff;border-radius:32px;padding:5px;text-align:center;white-space:nowrap;text-decoration:none;color:#143e9a;font:700 15px/36px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;"><span class="label" style="display:inline-block;width:156px;vertical-align:top;">View AI Brochure</span><span class="arrow" aria-hidden="true" style="display:inline-block;vertical-align:top;width:36px;height:36px;border-radius:50%;background-color:#1956c8;color:#ffffff;font:400 23px/35px Calibri,Arial,sans-serif;"><span>&#8594;</span></span></a>
                     </td>
                   </tr>
                 </table>
-              </td></tr>
-              <tr><td class="entry" style="padding:20px 0;border-bottom:1px solid #dce6f5;">
+              </td>
+            </tr>
+            <tr role="listitem">
+              <td class="entry" style="padding:20px 0;border-bottom:1px solid #dfe8f5;">
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                   <tr>
-                    <td class="number" width="43" valign="top" style="width:43px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;letter-spacing:-.6px;">03</td>
-                    <td class="description" valign="middle" align="left">
-                      <h3 class="question" style="margin:0;color:#132758;font:700 20px/25px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">What laboratory facilities are available?</h3>
+                    <td class="number" width="42" valign="top" style="width:42px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;">03</td>
+                    <td class="description" align="left" valign="middle">
+                      <h2 class="question" style="margin:0;color:#132758;font:700 19px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">What laboratory facilities are available?</h2>
                       <p class="answer" style="margin:5px 0 0;color:#495875;font:400 16px/23px 'Segoe UI',Arial,Helvetica,sans-serif;">Explore the university’s academic laboratories.</p>
                     </td>
-                    <td class="destination" align="right" valign="middle" width="174" style="padding-left:15px;">
-                      <a class="action link" href="https://www.sharda.ac.in/campuslife/details/academic-facilities/academic-laboratories/" target="_blank" rel="noopener" style="display:inline-block;padding:10px 0;color:#164fc9;font:700 15px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;text-decoration:none;"><span class="label">Explore Labs</span>&nbsp; <span class="arrow" aria-hidden="true" style="font:400 22px/0 Calibri,Arial,sans-serif;vertical-align:-1px;">&#8594;</span></a>
+                    <td class="destination" width="202" align="right" valign="middle" style="padding-left:20px;">
+                      <a class="action" href="https://www.sharda.ac.in/campuslife/details/academic-facilities/academic-laboratories/" target="_blank" rel="noopener" style="display:inline-block;background-color:#eaf2ff;border-radius:32px;padding:5px;text-align:center;white-space:nowrap;text-decoration:none;color:#143e9a;font:700 15px/36px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;"><span class="label" style="display:inline-block;width:156px;vertical-align:top;">Explore Labs</span><span class="arrow" aria-hidden="true" style="display:inline-block;vertical-align:top;width:36px;height:36px;border-radius:50%;background-color:#1956c8;color:#ffffff;font:400 23px/35px Calibri,Arial,sans-serif;"><span>&#8594;</span></span></a>
                     </td>
                   </tr>
                 </table>
-              </td></tr>
-              <tr><td class="entry" style="padding:20px 0;">
+              </td>
+            </tr>
+            <tr role="listitem">
+              <td class="entry" style="padding:20px 0;border-bottom:1px solid #dfe8f5;">
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                   <tr>
-                    <td class="number" width="43" valign="top" style="width:43px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;letter-spacing:-.6px;">04</td>
-                    <td class="description" valign="middle" align="left">
-                      <h3 class="question" style="margin:0;color:#132758;font:700 20px/25px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">What internship opportunities are available?</h3>
+                    <td class="number" width="42" valign="top" style="width:42px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;">04</td>
+                    <td class="description" align="left" valign="middle">
+                      <h2 class="question" style="margin:0;color:#132758;font:700 19px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">What internship opportunities are available?</h2>
                       <p class="answer" style="margin:5px 0 0;color:#495875;font:400 16px/23px 'Segoe UI',Arial,Helvetica,sans-serif;">Get information about internship opportunities.</p>
                     </td>
-                    <td class="destination" align="right" valign="middle" width="174" style="padding-left:15px;">
-                      <a class="action link" href="https://www.sharda.ac.in/placements/" target="_blank" rel="noopener" style="display:inline-block;padding:10px 0;color:#164fc9;font:700 15px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;text-decoration:none;"><span class="label">Explore Internships</span>&nbsp; <span class="arrow" aria-hidden="true" style="font:400 22px/0 Calibri,Arial,sans-serif;vertical-align:-1px;">&#8594;</span></a>
+                    <td class="destination" width="202" align="right" valign="middle" style="padding-left:20px;">
+                      <a class="action" href="https://www.sharda.ac.in/placements/" target="_blank" rel="noopener" style="display:inline-block;background-color:#eaf2ff;border-radius:32px;padding:5px;text-align:center;white-space:nowrap;text-decoration:none;color:#143e9a;font:700 15px/36px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;"><span class="label" style="display:inline-block;width:156px;vertical-align:top;">Explore Internships</span><span class="arrow" aria-hidden="true" style="display:inline-block;vertical-align:top;width:36px;height:36px;border-radius:50%;background-color:#1956c8;color:#ffffff;font:400 23px/35px Calibri,Arial,sans-serif;"><span>&#8594;</span></span></a>
                     </td>
                   </tr>
                 </table>
-              </td></tr>
-            </table>
-        </td></tr>
-
-        <tr><td aria-hidden="true" class="swoop swoop-in" height="48" bgcolor="#ffffff" style="font-size:0;line-height:0;">&nbsp;</td></tr>
-
-        <tr><td class="section" align="left" bgcolor="#eef5ff" style="padding:0 42px;">
-            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-              <tr><td class="section-title fees" style="padding:12px 0 15px;">
-                <h2 class="topic" style="margin:0;color:#102865;font:700 34px/42px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-1.4px;">Fees <em class="accent" style="font:italic 400 37px/42px Georgia,serif;color:#174bb7;letter-spacing:-1.4px;">&amp; admissions</em></h2>
-              </td></tr>
-              <tr><td class="split" style="padding:20px 0 12px;border-bottom:1px solid #cedef6;">
-                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;">
-                  <tr>
-                    <td class="half" valign="top" width="47%">
-                      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                        <tr>
-                          <td class="number" width="43" valign="top" style="width:43px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;letter-spacing:-.6px;">05</td>
-                          <td valign="top">
-                            <h3 class="question" style="margin:0;color:#132758;font:700 20px/25px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">What is the programme fee structure?</h3>
-                      <p class="answer" style="margin:5px 0 0;color:#495875;font:400 16px/23px 'Segoe UI',Arial,Helvetica,sans-serif;">See the 2026–27 fee booklet for your course.</p>
-                            <a class="action link" href="https://www.sharda.ac.in/attachments/downloadcenter_files/Fee_Booklet_2026_-271.pdf" target="_blank" rel="noopener" style="display:inline-block;padding:10px 0;color:#164fc9;font:700 15px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;text-decoration:none;"><span class="label">View Fee Booklet</span>&nbsp; <span class="arrow" aria-hidden="true" style="font:400 22px/0 Calibri,Arial,sans-serif;vertical-align:-1px;">&#8594;</span></a>
-                          </td>
-                        </tr>
-                      </table>
-                    </td>
-                    <td class="gutter" width="6%"></td>
-                    <td class="half" valign="top" width="47%">
-                      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                        <tr>
-                          <td class="number" width="43" valign="top" style="width:43px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;letter-spacing:-.6px;">06</td>
-                          <td valign="top">
-                            <h3 class="question" style="margin:0;color:#132758;font:700 20px/25px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">What scholarships are available?</h3>
-                      <p class="answer" style="margin:5px 0 0;color:#495875;font:400 16px/23px 'Segoe UI',Arial,Helvetica,sans-serif;">Explore scholarship options and eligibility criteria.</p>
-                            <a class="action link" href="https://www.sharda.ac.in/scholarship/" target="_blank" rel="noopener" style="display:inline-block;padding:10px 0;color:#164fc9;font:700 15px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;text-decoration:none;"><span class="label">View Scholarships</span>&nbsp; <span class="arrow" aria-hidden="true" style="font:400 22px/0 Calibri,Arial,sans-serif;vertical-align:-1px;">&#8594;</span></a>
-                          </td>
-                        </tr>
-                      </table>
-                    </td>
-                  </tr>
-                </table>
-              </td></tr>
-              <tr><td class="entry" style="padding:20px 0;">
+              </td>
+            </tr>
+            <tr role="listitem">
+              <td class="entry" style="padding:20px 0;border-bottom:1px solid #dfe8f5;">
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                   <tr>
-                    <td class="number" width="43" valign="top" style="width:43px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;letter-spacing:-.6px;">07</td>
-                    <td class="description" valign="middle" align="left">
-                      <h3 class="question" style="margin:0;color:#132758;font:700 20px/25px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">How do I apply to Sharda University?</h3>
+                    <td class="number" width="42" valign="top" style="width:42px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;">05</td>
+                    <td class="description" align="left" valign="middle">
+                      <h2 class="question" style="margin:0;color:#132758;font:700 19px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">What is the programme fee structure?</h2>
+                      <p class="answer" style="margin:5px 0 0;color:#495875;font:400 16px/23px 'Segoe UI',Arial,Helvetica,sans-serif;">See the 2026–27 fee booklet for your course.</p>
+                    </td>
+                    <td class="destination" width="202" align="right" valign="middle" style="padding-left:20px;">
+                      <a class="action" href="https://www.sharda.ac.in/attachments/downloadcenter_files/Fee_Booklet_2026_-271.pdf" target="_blank" rel="noopener" style="display:inline-block;background-color:#eaf2ff;border-radius:32px;padding:5px;text-align:center;white-space:nowrap;text-decoration:none;color:#143e9a;font:700 15px/36px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;"><span class="label" style="display:inline-block;width:156px;vertical-align:top;">View Fee Booklet</span><span class="arrow" aria-hidden="true" style="display:inline-block;vertical-align:top;width:36px;height:36px;border-radius:50%;background-color:#1956c8;color:#ffffff;font:400 23px/35px Calibri,Arial,sans-serif;"><span>&#8594;</span></span></a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr role="listitem">
+              <td class="entry" style="padding:20px 0;border-bottom:1px solid #dfe8f5;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td class="number" width="42" valign="top" style="width:42px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;">06</td>
+                    <td class="description" align="left" valign="middle">
+                      <h2 class="question" style="margin:0;color:#132758;font:700 19px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">What scholarships are available?</h2>
+                      <p class="answer" style="margin:5px 0 0;color:#495875;font:400 16px/23px 'Segoe UI',Arial,Helvetica,sans-serif;">Explore scholarship options and eligibility criteria.</p>
+                    </td>
+                    <td class="destination" width="202" align="right" valign="middle" style="padding-left:20px;">
+                      <a class="action" href="https://www.sharda.ac.in/scholarship/" target="_blank" rel="noopener" style="display:inline-block;background-color:#eaf2ff;border-radius:32px;padding:5px;text-align:center;white-space:nowrap;text-decoration:none;color:#143e9a;font:700 15px/36px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;"><span class="label" style="display:inline-block;width:156px;vertical-align:top;">View Scholarships</span><span class="arrow" aria-hidden="true" style="display:inline-block;vertical-align:top;width:36px;height:36px;border-radius:50%;background-color:#1956c8;color:#ffffff;font:400 23px/35px Calibri,Arial,sans-serif;"><span>&#8594;</span></span></a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr role="listitem">
+              <td class="entry" style="padding:20px 0;border-bottom:1px solid #dfe8f5;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td class="number" width="42" valign="top" style="width:42px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;">07</td>
+                    <td class="description" align="left" valign="middle">
+                      <h2 class="question" style="margin:0;color:#132758;font:700 19px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">How do I apply to Sharda University?</h2>
                       <p class="answer" style="margin:5px 0 0;color:#495875;font:400 16px/23px 'Segoe UI',Arial,Helvetica,sans-serif;">Access the online admission application form.</p>
                     </td>
-                    <td class="destination" align="right" valign="middle" width="174" style="padding-left:15px;">
-                      <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#ffce44" style="border-radius:28px;mso-padding-alt:0 23px;"><a class="action gold" href="https://www.sharda.ac.in/apply/?utm_source=SU_Website&amp;utm_medium=Apply_Header&amp;utm_campaign=SU_Admissions_2027" target="_blank" rel="noopener" style="display:inline-block;padding:0 23px;background-color:#ffce44;border-radius:28px;color:#0a265d;font:700 17px/48px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;text-decoration:none;"><span class="label">Apply Now</span>&nbsp; <span class="arrow" aria-hidden="true" style="font:400 22px/0 Calibri,Arial,sans-serif;vertical-align:-1px;">&#8594;</span></a></td></tr></table>
+                    <td class="destination" width="202" align="right" valign="middle" style="padding-left:20px;">
+                      <a class="action gold" href="https://www.sharda.ac.in/apply/?utm_source=SU_Website&amp;utm_medium=Apply_Header&amp;utm_campaign=SU_Admissions_2027" target="_blank" rel="noopener" style="display:inline-block;background-color:#ffce44;border-radius:32px;padding:5px;text-align:center;white-space:nowrap;text-decoration:none;color:#102858;font:700 16px/36px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;"><span class="label" style="display:inline-block;width:156px;vertical-align:top;">Apply Now</span><span class="arrow" aria-hidden="true" style="display:inline-block;vertical-align:top;width:36px;height:36px;border-radius:50%;background-color:#102858;color:#ffffff;font:400 23px/35px Calibri,Arial,sans-serif;"><span>&#8594;</span></span></a>
                     </td>
                   </tr>
                 </table>
-              </td></tr>
-            </table>
-        </td></tr>
-
-        <tr><td aria-hidden="true" class="swoop swoop-out" height="48" bgcolor="#eef5ff" style="font-size:0;line-height:0;">&nbsp;</td></tr>
-
-        <tr><td class="section" align="left" bgcolor="#ffffff" style="padding:0 42px;">
-            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-              <tr><td class="section-title life" style="padding:12px 0 15px;">
-                <h2 class="topic" style="margin:0;color:#102865;font:700 34px/42px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-1.4px;">Life <em class="accent" style="font:italic 400 37px/42px Georgia,serif;color:#174bb7;letter-spacing:-1.4px;">at Sharda</em></h2>
-              </td></tr>
-              <tr><td class="entry" style="padding:20px 0;border-bottom:1px solid #dce6f5;">
+              </td>
+            </tr>
+            <tr role="listitem">
+              <td class="entry" style="padding:20px 0;border-bottom:1px solid #dfe8f5;">
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                   <tr>
-                    <td class="number" width="43" valign="top" style="width:43px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;letter-spacing:-.6px;">08</td>
-                    <td class="description" valign="middle" align="left">
-                      <h3 class="question" style="margin:0;color:#132758;font:700 20px/25px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">Why choose Sharda University?</h3>
+                    <td class="number" width="42" valign="top" style="width:42px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;">08</td>
+                    <td class="description" align="left" valign="middle">
+                      <h2 class="question" style="margin:0;color:#132758;font:700 19px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">Why choose Sharda University?</h2>
                       <p class="answer" style="margin:5px 0 0;color:#495875;font:400 16px/23px 'Segoe UI',Arial,Helvetica,sans-serif;">Discover more about the university.</p>
                     </td>
-                    <td class="destination" align="right" valign="middle" width="174" style="padding-left:15px;">
-                      <a class="action link" href="https://www.sharda.ac.in/about-us/" target="_blank" rel="noopener" style="display:inline-block;padding:10px 0;color:#164fc9;font:700 15px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;text-decoration:none;"><span class="label">Explore Sharda</span>&nbsp; <span class="arrow" aria-hidden="true" style="font:400 22px/0 Calibri,Arial,sans-serif;vertical-align:-1px;">&#8594;</span></a>
+                    <td class="destination" width="202" align="right" valign="middle" style="padding-left:20px;">
+                      <a class="action" href="https://www.sharda.ac.in/about-us/" target="_blank" rel="noopener" style="display:inline-block;background-color:#eaf2ff;border-radius:32px;padding:5px;text-align:center;white-space:nowrap;text-decoration:none;color:#143e9a;font:700 15px/36px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;"><span class="label" style="display:inline-block;width:156px;vertical-align:top;">Explore Sharda</span><span class="arrow" aria-hidden="true" style="display:inline-block;vertical-align:top;width:36px;height:36px;border-radius:50%;background-color:#1956c8;color:#ffffff;font:400 23px/35px Calibri,Arial,sans-serif;"><span>&#8594;</span></span></a>
                     </td>
                   </tr>
                 </table>
-              </td></tr>
-              <tr><td class="entry" style="padding:20px 0;border-bottom:1px solid #dce6f5;">
+              </td>
+            </tr>
+            <tr role="listitem">
+              <td class="entry" style="padding:20px 0;border-bottom:1px solid #dfe8f5;">
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                   <tr>
-                    <td class="number" width="43" valign="top" style="width:43px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;letter-spacing:-.6px;">09</td>
-                    <td class="description" valign="middle" align="left">
-                      <h3 class="question" style="margin:0;color:#132758;font:700 20px/25px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">What extracurricular activities are available?</h3>
+                    <td class="number" width="42" valign="top" style="width:42px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;">09</td>
+                    <td class="description" align="left" valign="middle">
+                      <h2 class="question" style="margin:0;color:#132758;font:700 19px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">What extracurricular activities are available?</h2>
                       <p class="answer" style="margin:5px 0 0;color:#495875;font:400 16px/23px 'Segoe UI',Arial,Helvetica,sans-serif;">Explore student activities and campus life.</p>
                     </td>
-                    <td class="destination" align="right" valign="middle" width="174" style="padding-left:15px;">
-                      <a class="action link" href="https://www.sharda.ac.in/campuslife/details/academic-facilities/students-activities-center/" target="_blank" rel="noopener" style="display:inline-block;padding:10px 0;color:#164fc9;font:700 15px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;text-decoration:none;"><span class="label">Explore Activities</span>&nbsp; <span class="arrow" aria-hidden="true" style="font:400 22px/0 Calibri,Arial,sans-serif;vertical-align:-1px;">&#8594;</span></a>
+                    <td class="destination" width="202" align="right" valign="middle" style="padding-left:20px;">
+                      <a class="action" href="https://www.sharda.ac.in/campuslife/details/academic-facilities/students-activities-center/" target="_blank" rel="noopener" style="display:inline-block;background-color:#eaf2ff;border-radius:32px;padding:5px;text-align:center;white-space:nowrap;text-decoration:none;color:#143e9a;font:700 15px/36px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;"><span class="label" style="display:inline-block;width:156px;vertical-align:top;">Explore Activities</span><span class="arrow" aria-hidden="true" style="display:inline-block;vertical-align:top;width:36px;height:36px;border-radius:50%;background-color:#1956c8;color:#ffffff;font:400 23px/35px Calibri,Arial,sans-serif;"><span>&#8594;</span></span></a>
                     </td>
                   </tr>
                 </table>
-              </td></tr>
-              <tr><td class="entry" style="padding:20px 0;">
+              </td>
+            </tr>
+            <tr role="listitem">
+              <td class="entry" style="padding:20px 0;border-bottom:1px solid #dfe8f5;">
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                   <tr>
-                    <td class="number" width="43" valign="top" style="width:43px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;letter-spacing:-.6px;">10</td>
-                    <td class="description" valign="middle" align="left">
-                      <h3 class="question" style="margin:0;color:#132758;font:700 20px/25px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">What sports facilities are available?</h3>
+                    <td class="number" width="42" valign="top" style="width:42px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;">10</td>
+                    <td class="description" align="left" valign="middle">
+                      <h2 class="question" style="margin:0;color:#132758;font:700 19px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">What sports facilities are available?</h2>
                       <p class="answer" style="margin:5px 0 0;color:#495875;font:400 16px/23px 'Segoe UI',Arial,Helvetica,sans-serif;">Discover sports facilities and activities.</p>
                     </td>
-                    <td class="destination" align="right" valign="middle" width="174" style="padding-left:15px;">
-                      <a class="action link" href="https://www.sharda.ac.in/dsw/sports/" target="_blank" rel="noopener" style="display:inline-block;padding:10px 0;color:#164fc9;font:700 15px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;text-decoration:none;"><span class="label">Explore Sports</span>&nbsp; <span class="arrow" aria-hidden="true" style="font:400 22px/0 Calibri,Arial,sans-serif;vertical-align:-1px;">&#8594;</span></a>
+                    <td class="destination" width="202" align="right" valign="middle" style="padding-left:20px;">
+                      <a class="action" href="https://www.sharda.ac.in/dsw/sports/" target="_blank" rel="noopener" style="display:inline-block;background-color:#eaf2ff;border-radius:32px;padding:5px;text-align:center;white-space:nowrap;text-decoration:none;color:#143e9a;font:700 15px/36px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;"><span class="label" style="display:inline-block;width:156px;vertical-align:top;">Explore Sports</span><span class="arrow" aria-hidden="true" style="display:inline-block;vertical-align:top;width:36px;height:36px;border-radius:50%;background-color:#1956c8;color:#ffffff;font:400 23px/35px Calibri,Arial,sans-serif;"><span>&#8594;</span></span></a>
                     </td>
                   </tr>
                 </table>
-              </td></tr>
-            </table>
-        </td></tr>
-
-        <tr><td class="tour" bgcolor="#102d7e" align="left" style="padding:36px 42px 40px;">
-          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-            <tr>
-              <td class="number" width="43" valign="top" style="width:43px;padding-top:4px;color:#ffcf44;font:italic 400 21px/24px Georgia,serif;">11</td>
-              <td valign="top">
-                <h3 class="question" style="margin:0;color:#ffffff;font:700 30px/33px 'Segoe UI',Arial,sans-serif;letter-spacing:-1px;">Can I explore the<br><em class="accent" style="font:italic 400 36px/40px Georgia,serif;color:#ffcf44;letter-spacing:-1.4px;">campus virtually?</em></h3>
-                <p class="answer" style="margin:12px 0 18px;color:#f0f6ff;font:400 16px/23px 'Segoe UI',Arial,sans-serif;">Experience the university through its virtual campus tour.</p>
-                <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#ffffff" style="border-radius:28px;mso-padding-alt:0 23px;"><a class="action visit" href="https://www.sharda.ac.in/admissions/vtour/" target="_blank" rel="noopener" style="display:inline-block;padding:0 23px;background-color:#ffffff;border-radius:28px;color:#0a265d;font:700 17px/48px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;text-decoration:none;"><span class="label">Take a Virtual Tour</span>&nbsp; <span class="arrow" aria-hidden="true" style="font:400 22px/0 Calibri,Arial,sans-serif;vertical-align:-1px;">&#8594;</span></a></td></tr></table>
+              </td>
+            </tr>
+            <tr role="listitem">
+              <td class="entry" style="padding:20px 0;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td class="number" width="42" valign="top" style="width:42px;padding-top:1px;color:#3263ca;font:italic 400 21px/24px Georgia,serif;">11</td>
+                    <td class="description" align="left" valign="middle">
+                      <h2 class="question" style="margin:0;color:#132758;font:700 19px/24px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.5px;">Can I explore the campus virtually?</h2>
+                      <p class="answer" style="margin:5px 0 0;color:#495875;font:400 16px/23px 'Segoe UI',Arial,Helvetica,sans-serif;">Experience the university through its virtual campus tour.</p>
+                    </td>
+                    <td class="destination" width="202" align="right" valign="middle" style="padding-left:20px;">
+                      <a class="action" href="https://www.sharda.ac.in/admissions/vtour/" target="_blank" rel="noopener" style="display:inline-block;background-color:#eaf2ff;border-radius:32px;padding:5px;text-align:center;white-space:nowrap;text-decoration:none;color:#143e9a;font:700 15px/36px 'Segoe UI',Arial,Helvetica,sans-serif;letter-spacing:-.2px;"><span class="label" style="display:inline-block;width:156px;vertical-align:top;">Take a Virtual Tour</span><span class="arrow" aria-hidden="true" style="display:inline-block;vertical-align:top;width:36px;height:36px;border-radius:50%;background-color:#1956c8;color:#ffffff;font:400 23px/35px Calibri,Arial,sans-serif;"><span>&#8594;</span></span></a>
+                    </td>
+                  </tr>
+                </table>
               </td>
             </tr>
           </table>
         </td></tr>
+        <tr aria-hidden="true"><td class="landscape" style="font-size:0;line-height:0;"></td></tr>
       </table>
       <!--[if mso]></td></tr></table><![endif]-->
     </td></tr>

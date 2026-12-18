@@ -11,14 +11,12 @@
   <xml><o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml>
   <style>
     body,table,td,h1,h2,p,a,span { font-family:Arial,sans-serif!important; }
-    .herohead,.herohead span { font-family:Georgia,'Times New Roman',serif!important; }
-    .question,.num { font-weight:700!important; }
+    .herohead,.question,.num { font-weight:700!important; }
     .copy { padding-bottom:16px!important; }
   </style>
   <![endif]-->
   <!--[if !mso]><!-->
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700;800&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;display=swap" rel="stylesheet">
   <!--<![endif]-->
   <style>
     body,table,td,p,a,h1,h2 { -webkit-text-size-adjust:100%;-ms-text-size-adjust:100%; }
@@ -27,7 +25,7 @@
     a[x-apple-data-detectors] { color:inherit!important;text-decoration:none!important; }
     a.cta:hover { color:#151f50!important;text-decoration:underline!important;text-underline-offset:3px; }
     a:focus { outline:3px solid #ecaa18;outline-offset:2px; }
-    .tagline,.question,.address { text-wrap:balance; }
+    .question,.address { text-wrap:balance; }
     .answer { text-wrap:pretty; }
     .track {
       background-image:radial-gradient(circle,#c3d3f6 1.5px,transparent 1.8px);
@@ -35,18 +33,6 @@
     }
     @media screen and (max-width:540px) {
       .inset { padding-left:18px!important;padding-right:18px!important; }
-    }
-    @media screen and (max-width:700px) {
-      .inside { padding-left:23px!important; }
-      .wordmark img { width:134px!important; }
-      .herohead { font-size:36px!important; }
-      .tagline { font-size:16px!important; }
-    }
-    @media screen and (max-width:540px) {
-      .inside { padding-left:15px!important; }
-      .wordmark img { width:80px!important; }
-      .herohead { font-size:21px!important; }
-      .tagline { font-size:12px!important; }
     }
     @media screen and (max-width:700px) {
       .outside { padding:0!important; }
@@ -68,33 +54,42 @@
       .copy { padding:3px 0 0 11px!important; }
     }
     @media screen and (max-width:700px) {
-      .inside { padding-left:4.85vw!important; }
-      .wordmark img { width:24.9vw!important; }
-      .herohead { font-size:6.7vw!important; }
-      .tagline { font-size:2.72vw!important; }
+      .intake { font-size:12px!important; }
+      .herohead { font-size:44px!important; }
     }
-    @media screen and (max-width:440px) {
-      .tagline { font-size:12px!important; }
+    @media screen and (max-width:540px) {
+      .intake { font-size:10px!important; }
+      .herohead { font-size:30px!important; }
+    }
+    @media screen and (max-width:365px) {
+      .herohead { font-size:26px!important; }
+    }
+    @media screen and (max-width:700px) {
+      .intake { font-size:max(10px,2.05vw)!important; }
+      .herohead { font-size:8.8vw!important; }
     }
   </style>
   <style>
-    /* Size the banner text to the reading pane when it is narrower than the window. */
     @supports (container-type:inline-size) and (font-size:1cqi) {
-      .inside { container-type:inline-size;padding-left:10.3%!important; }
-      .wordmark img { width:59cqi!important; }
-      .herohead { font-size:15.9cqi!important; }
-      .tagline { font-size:clamp(12px,6.44cqi,19px)!important; }
+      .cover { container-type:inline-size; }
+      .intake { font-size:max(10px,2.05cqi)!important; }
+      .herohead { font-size:8.8cqi!important; }
     }
-    .paper {
-      background-image:linear-gradient(90deg,rgba(25,66,197,0) 68%,#1942c5 100%),
-        linear-gradient(0deg,rgba(205,224,255,.055) 1px,transparent 1px),
-        linear-gradient(90deg,rgba(205,224,255,.055) 1px,transparent 1px),
-        linear-gradient(90deg,#0a1e60,#1942c5 96%)!important;
-      background-size:100% 100%,26px 26px,26px 26px,100% 100%;background-position:center;
+  </style>
+  <style>
+    /* Paper plane above the headline and FAQ bubbles above the portrait. */
+    .banner-art {
+      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 352' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='.8' y2='1'%3E%3Cstop stop-color='%2398caff'/%3E%3Cstop offset='.58' stop-color='%236198fa'/%3E%3Cstop offset='1' stop-color='%233265de'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='586' cy='289' r='201' fill='url(%23sky)'/%3E%3Ccircle cx='586' cy='289' r='214' fill='none' stroke='%23fff' stroke-width='2'/%3E%3Cg transform='translate(198 14) scale(.69)' opacity='.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='rotate(-6 625 40)'%3E%3Cpath d='M614 21H636Q647 21 647 32V43Q647 54 636 54H619L608 62L610 53Q603 51 603 43V32Q603 21 614 21Z' fill='%23edf5ff' stroke='%235786ce' stroke-width='2.8'/%3E%3Cpath d='M619 33C619 26 631 26 631 33C631 38 625 37 625 41' fill='none' stroke='%235786ce' stroke-width='3.4'/%3E%3Ccircle cx='625' cy='47' r='2.2' fill='%235786ce'/%3E%3C/g%3E%3Cpath d='M645 41H661Q672 41 672 52V55Q672 62 666 64L668 71L658 65H645Q634 65 634 54V52Q634 41 645 41Z' fill='%23e5f0ff' stroke='%235786ce' stroke-width='2.4'/%3E%3Cg fill='%235786ce'%3E%3Ccircle cx='645' cy='53' r='2.3'/%3E%3Ccircle cx='653' cy='53' r='2.3'/%3E%3Ccircle cx='661' cy='53' r='2.3'/%3E%3C/g%3E%3C/g%3E%3Cg stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M224 57C254 32 292 35 290 52C288 68 261 63 270 47C285 20 322 79 355 56' fill='none' stroke='%236090e4' stroke-width='2.6' stroke-dasharray='3 7'/%3E%3Cg stroke='%231b49b6' stroke-width='2.8'%3E%3Cpath d='M349 44L410 21L398 69L381 59L366 70V51Z' fill='%23fff'/%3E%3Cpath d='M366 51L410 21L374 55L366 70Z' fill='%2399bdff'/%3E%3Cpath d='M366 70L374 55L381 59Z' fill='%231b49b6'/%3E%3Cpath d='M410 21L398 69L374 55Z' fill='%23ffce43'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      background-position:center;
+      background-repeat:no-repeat;
+      background-size:100% 100%;
     }
-    .moment { position:relative; }
-    .moment:after { content:'';display:block;position:absolute;left:0;right:0;pointer-events:none; }
-    .moment:after { top:0;bottom:0;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 371 410%22 fill=%22none%22 preserveAspectRatio=%22none%22%3E%3Cg transform=%22translate(0 0)%22%3E%3Cpath fill=%22%231942c5%22 d=%22M0 0H43L7 410H0Z%22/%3E%3Cpath fill=%22%23fffdf9%22 d=%22M35 0L35 8L35 15L31 20L31 28L32 34L31 40L35 44L31 48L34 53L32 55L30 63L31 66L30 72L33 79L34 83L29 91L30 96L27 102L28 109L24 117L26 123L24 125L22 132L26 139L23 144L22 147L21 155L23 158L20 162L22 166L23 169L24 175L23 179L20 183L20 188L20 193L22 199L20 202L19 207L17 211L19 213L19 219L15 225L14 229L16 234L16 238L13 242L15 248L12 252L14 259L14 264L11 268L15 276L11 281L15 283L11 290L12 294L13 299L14 306L9 313L11 318L7 326L9 329L8 336L4 342L5 347L7 353L5 357L5 365L3 369L3 371L3 375L2 381L3 383L3 385L4 389L3 394L4 397L5 403L2 410L1 414L0 416L14 416L14 413L9 408L10 404L10 400L13 396L16 391L14 386L16 383L16 377L15 373L20 370L16 365L20 360L21 352L18 349L17 346L19 342L22 338L20 335L20 329L20 324L20 317L20 310L22 304L21 299L24 292L22 288L25 283L25 277L23 270L25 264L29 258L27 252L30 249L28 242L31 239L28 235L31 227L33 223L31 217L30 210L32 202L28 194L28 190L33 186L33 179L32 176L33 170L32 162L33 158L34 155L34 152L38 149L37 142L40 137L37 131L41 126L37 120L40 117L39 114L37 107L37 102L39 96L38 92L41 89L42 86L43 80L40 76L44 68L41 62L41 59L44 55L42 51L48 46L47 42L47 38L50 34L51 31L51 26L51 21L48 18L50 13L48 7L46 0Z%22/%3E%3Cpath d=%22M179 62l9 -21m9 28 24 -14m-21 29 15 1%22 stroke=%22%23ffda3c%22 stroke-linecap=%22round%22 stroke-width=%225%22/%3E%3C/g%3E%3C/svg%3E") no-repeat center;background-size:100% 100%; }
+    /* Trim the edge artifacts in the 824 x 1063 cutout, leaving the JPEG fallback intact. */
+    .banner-art source[type="image/avif"] + img {
+      mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 824 1063' preserveAspectRatio='none'%3E%3Cpath d='M181 1065L182 1057L176 1052Q184 1023 196 995C169 990 145 987 115 983C89 980 66 932 68 901Q68 886 76 868C80 834 82 811 91 777C106 701 124 616 146 572C151 540 153 510 172 507C220 494 270 481 307 470L342 442Q353 425 366 420Q368 403 363 372Q346 356 340 330C329 330 324 317 319 305C312 283 300 269 312 257C301 241 302 218 306 193C310 150 328 117 352 107C359 64 394 52 431 51Q478 51 504 108C538 123 556 173 554 232C564 235 558 256 555 268C551 284 548 310 531 313Q528 348 505 374Q498 410 503 448C517 456 519 480 548 492L681 543C702 555 705 586 716 638L740 747Q762 839 771 889C788 934 771 977 744 1004Q726 1020 672 1039L680 1065Z'/%3E%3C/svg%3E");
+      mask-size:100% 100%;
+      mask-repeat:no-repeat;
+    }
   </style>
 </head>
 <body style="margin:0;padding:0;background-color:#edf1fa;color:#151f50;font-family:'DM Sans','Segoe UI',Arial,sans-serif;">
@@ -106,25 +101,36 @@
     <tr><td class="outside" align="center" style="padding:24px 0;">
       <!--[if mso]><table role="presentation" border="0" cellpadding="0" cellspacing="0" width="700"><tr><td><![endif]-->
       <table id="emailer" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#ffffff" style="max-width:700px;">
-        <tr><td class="banner" bgcolor="#1942c5">
-          <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="table-layout:fixed;">
-            <tr>
-              <td class="paper" width="47%" valign="middle" bgcolor="#123389" style="background-image:linear-gradient(90deg,#0a1e60 0%,#1942c5 96%);">
-                <div class="inside" style="padding-left:34px;">
-                  <div class="wordmark">
-                    <img src="https://admissions.sharda.ac.in/img/logo.png" width="174" alt="Sharda University" style="display:block;width:174px;height:auto;border:0;color:#ffffff;font:700 16px/22px Arial,sans-serif;">
+        <tr><td class="banner" bgcolor="#e6efff" style="border-bottom:3px solid #151f50;background-image:linear-gradient(112deg,#f0f6ff 0%,#e1edff 47%,#c4dcff 100%);">
+          <div class="cover">
+            <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#151f50" style="table-layout:fixed;">
+              <tr>
+                <td width="50%" valign="middle" style="padding:2% 0 2% 4.5%;">
+                  <img src="https://admissions.sharda.ac.in/img/logo.png" width="146" alt="Sharda University" style="display:block;width:46%;height:auto;border:0;color:#ffffff;font:700 16px/22px Arial,sans-serif;">
+                </td>
+                <td width="50%" align="right" valign="middle" style="padding-right:5.15%;">
+                  <p class="intake" style="margin:0;color:#ffffff;font:700 14px/1.3 'DM Sans','Segoe UI',Arial,sans-serif;letter-spacing:.13em;">ADMISSIONS 2027</p>
+                </td>
+              </tr>
+            </table>
+            <table class="banner-art" role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="table-layout:fixed;">
+              <tr>
+                <td width="55%" valign="middle">
+                  <div style="padding:12% 0 12% 9.35%;">
+                    <h1 class="herohead" style="margin:0;color:#151f50;font:800 60px/1.03 'DM Sans',Tahoma,Arial,sans-serif;letter-spacing:-.045em;">Frequently <br>asked <br><span style="color:#204bcb;">questions</span></h1>
                   </div>
-                  <h1 class="herohead" style="margin:.78em 0 .62em;font:400 47px/1.1 'DM Serif Display',Georgia,'Times New Roman',serif;letter-spacing:-.025em;color:#ffffff;">Admissions <br><span style="font-style:italic;font-size:1.4em;line-height:1.05;color:#ffda62;">FAQ</span></h1>
-                  <p class="tagline" style="margin:0;max-width:95%;font:400 19px/1.25 'DM Sans','Segoe UI',Arial,sans-serif;letter-spacing:-.2px;color:#ffffff;">How to apply, what it costs and where to stay.</p>
-                </div>
-              </td>
-              <td width="53%" valign="middle">
-                <div class="moment">
-                  <img src="https://images.pexels.com/photos/7972742/pexels-photo-7972742.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=742&amp;h=820" width="371" alt="Three graduates taking a selfie with their diplomas" style="display:block;width:100%;height:auto;border:0;color:#ffffff;font:14px/20px Arial,sans-serif;">
-                </div>
-              </td>
-            </tr>
-          </table>
+                </td>
+                <td width="45%" valign="bottom">
+                  <div style="padding:4% 11.4% 0 5%;font-size:0;line-height:0;">
+                    <picture>
+                      <source type="image/avif" srcset="https://global.sharda.ac.in/apply/assets/img/programmes/business.avif">
+                      <img src="https://global.sharda.ac.in/apply/assets/img/programmes/law.jpg" width="263" alt="Student in a blazer holding study materials" style="display:block;width:100%;height:auto;border:0;color:#151f50;font:14px/20px Arial,sans-serif;">
+                    </picture>
+                  </div>
+                </td>
+              </tr>
+            </table>
+          </div>
         </td></tr>
 
         <tr><td class="inset" style="padding:30px 36px 24px;">
@@ -169,8 +175,8 @@
               <td class="copy" valign="top" style="padding:7px 0 0 19px;">
                 <div class="detail" style="padding-bottom:9px;margin-bottom:18px;border-bottom:1px solid #dfe5f2;">
                   <h2 class="question" style="margin:0;color:#151f50;font:800 22px/27px 'DM Sans','Segoe UI',Arial,sans-serif;letter-spacing:-.6px;">What are the fees for my course?</h2>
-                  <p class="answer" style="max-width:515px;margin:6px 0 0;color:#414e6a;font:400 17px/25px 'DM Sans','Segoe UI',Arial,sans-serif;">Use the 2026 fee booklet as a guide to programme costs. Fees for your intake may differ.</p>
-                  <a class="cta" target="_blank" href="https://www.sharda.ac.in/attachments/downloadcenter_files/Fee_Booklet_2026_-271.pdf" style="display:inline-block;padding:10px 0;color:#154dca;text-decoration:none;font:700 16px/24px 'DM Sans','Segoe UI',Arial,sans-serif;">View 2026 fees&nbsp; <span aria-hidden="true" style="font:700 19px/20px Arial,sans-serif;">&#8594;</span></a>
+                  <p class="answer" style="max-width:515px;margin:6px 0 0;color:#414e6a;font:400 17px/25px 'DM Sans','Segoe UI',Arial,sans-serif;">Use the 2027 fee booklet as a guide to programme costs. Fees for your intake may differ.</p>
+                  <a class="cta" target="_blank" href="https://www.sharda.ac.in/attachments/downloadcenter_files/Fee_Booklet_2026_-271.pdf" style="display:inline-block;padding:10px 0;color:#154dca;text-decoration:none;font:700 16px/24px 'DM Sans','Segoe UI',Arial,sans-serif;">View 2027 fees&nbsp; <span aria-hidden="true" style="font:700 19px/20px Arial,sans-serif;">&#8594;</span></a>
                 </div>
               </td>
             </tr>
@@ -200,7 +206,7 @@
                 <div class="detail" style="padding-bottom:9px;margin-bottom:18px;border-bottom:1px solid #dfe5f2;">
                   <h2 class="question" style="margin:0;color:#151f50;font:800 22px/27px 'DM Sans','Segoe UI',Arial,sans-serif;letter-spacing:-.6px;">Where can I check placements?</h2>
                   <p class="answer" style="max-width:515px;margin:6px 0 0;color:#414e6a;font:400 17px/25px 'DM Sans','Segoe UI',Arial,sans-serif;">Your programme brochure includes both course information and placement details.</p>
-                  <a class="cta" target="_blank" href="https://drive.google.com/file/d/1mMsKKypmONr3BlsSazy5_SdcR97-2ssj/view" style="display:inline-block;padding:10px 0;color:#154dca;text-decoration:none;font:700 16px/24px 'DM Sans','Segoe UI',Arial,sans-serif;">View brochure&nbsp; <span aria-hidden="true" style="font:700 19px/20px Arial,sans-serif;">&#8594;</span></a>
+                  <a class="cta" target="_blank" href="https://drive.google.com/file/d/1u3kAlzt1liUHbaWB3xI2PEGsZZR3qw_y/view?usp=drive_link" style="display:inline-block;padding:10px 0;color:#154dca;text-decoration:none;font:700 16px/24px 'DM Sans','Segoe UI',Arial,sans-serif;">View brochure&nbsp; <span aria-hidden="true" style="font:700 19px/20px Arial,sans-serif;">&#8594;</span></a>
                 </div>
               </td>
             </tr>
@@ -215,7 +221,7 @@
                 <div class="detail" style="padding-bottom:9px;margin-bottom:18px;border-bottom:1px solid #dfe5f2;">
                   <h2 class="question" style="margin:0;color:#151f50;font:800 22px/27px 'DM Sans','Segoe UI',Arial,sans-serif;letter-spacing:-.6px;">Is hostel accommodation available?</h2>
                   <p class="answer" style="max-width:515px;margin:6px 0 0;color:#414e6a;font:400 17px/25px 'DM Sans','Segoe UI',Arial,sans-serif;">Yes. Sharda offers furnished AC and non-AC rooms, and your hostel fee includes meals.</p>
-                  <a class="cta" target="_blank" href="{HostelURL}" style="display:inline-block;padding:10px 0;color:#154dca;text-decoration:none;font:700 16px/24px 'DM Sans','Segoe UI',Arial,sans-serif;">Explore hostels&nbsp; <span aria-hidden="true" style="font:700 19px/20px Arial,sans-serif;">&#8594;</span></a>
+                  <a class="cta" target="_blank" href="https://www.sharda.ac.in/campuslife/residential-facilities/" style="display:inline-block;padding:10px 0;color:#154dca;text-decoration:none;font:700 16px/24px 'DM Sans','Segoe UI',Arial,sans-serif;">Explore hostels&nbsp; <span aria-hidden="true" style="font:700 19px/20px Arial,sans-serif;">&#8594;</span></a>
                 </div>
               </td>
             </tr>
@@ -230,7 +236,7 @@
                 <div class="detail" style="padding-bottom:9px;margin-bottom:18px;border-bottom:1px solid #dfe5f2;">
                   <h2 class="question" style="margin:0;color:#151f50;font:800 22px/27px 'DM Sans','Segoe UI',Arial,sans-serif;letter-spacing:-.6px;">Where can I explore AI courses?</h2>
                   <p class="answer" style="max-width:515px;margin:6px 0 0;color:#414e6a;font:400 17px/25px 'DM Sans','Segoe UI',Arial,sans-serif;">Sharda’s guides show how artificial intelligence can help you edit films or design buildings.</p>
-                  <a class="cta" target="_blank" href="https://www.sharda.ac.in/about/aiintegratedprogram" style="display:inline-block;padding:10px 0;color:#154dca;text-decoration:none;font:700 16px/24px 'DM Sans','Segoe UI',Arial,sans-serif;">View AI guides&nbsp; <span aria-hidden="true" style="font:700 19px/20px Arial,sans-serif;">&#8594;</span></a>
+                  <a class="cta" target="_blank" href="https://drive.google.com/file/d/1b_3A2RnKu5qtN7NMpPUD6VBBFMXcw35w/view?usp=sharing" style="display:inline-block;padding:10px 0;color:#154dca;text-decoration:none;font:700 16px/24px 'DM Sans','Segoe UI',Arial,sans-serif;">View AI guide&nbsp; <span aria-hidden="true" style="font:700 19px/20px Arial,sans-serif;">&#8594;</span></a>
                 </div>
               </td>
             </tr>
@@ -260,7 +266,7 @@
                 <div class="detail" style="padding-bottom:9px;margin-bottom:18px;border-bottom:1px solid #dfe5f2;">
                   <h2 class="question" style="margin:0;color:#151f50;font:800 22px/27px 'DM Sans','Segoe UI',Arial,sans-serif;letter-spacing:-.6px;">How can I find an internship?</h2>
                   <p class="answer" style="max-width:515px;margin:6px 0 0;color:#414e6a;font:400 17px/25px 'DM Sans','Segoe UI',Arial,sans-serif;">Contact the placement team. They connect students with employers for summer internships.</p>
-                  <a class="cta" target="_blank" href="https://www.sharda.ac.in/placements/" style="display:inline-block;padding:10px 0;color:#154dca;text-decoration:none;font:700 16px/24px 'DM Sans','Segoe UI',Arial,sans-serif;">Explore placements&nbsp; <span aria-hidden="true" style="font:700 19px/20px Arial,sans-serif;">&#8594;</span></a>
+                  <a class="cta" target="_blank" href="https://www.sharda.ac.in/placements#contact-placement" style="display:inline-block;padding:10px 0;color:#154dca;text-decoration:none;font:700 16px/24px 'DM Sans','Segoe UI',Arial,sans-serif;">Explore internships&nbsp; <span aria-hidden="true" style="font:700 19px/20px Arial,sans-serif;">&#8594;</span></a>
                 </div>
               </td>
             </tr>
